@@ -1,0 +1,529 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>AI・ロボティクス技術ニュース RSS</title>
+        <link>https://takashinnosuke.github.io/slack_AI_news_bot/</link>
+        <description>AI・ロボティクスに関連するテック情報やニュースをまとめたRSSフィード</description>
+        <lastBuildDate>Sun, 06 Dec 2026 14:11:09 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>takashinnosuke/slack_AI_news_bot</generator>
+        <language>ja</language>
+        <image>
+            <title>AI・ロボティクス技術ニュース RSS</title>
+            <url>https://takashinnosuke.github.io/slack_AI_news_bot/images/icon.png</url>
+            <link>https://takashinnosuke.github.io/slack_AI_news_bot/</link>
+        </image>
+        <copyright>takashinnosuke/slack_AI_news_bot</copyright>
+        <atom:link href="https://takashinnosuke.github.io/slack_AI_news_bot/feeds/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[ハクオウロボティクスの自動フォークリフト「AutoFork」、第12回ロボット大賞で優秀賞 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/hakuouroboteikusu-no-jidou-fookurifuto-autofork-dai-12-kai-r-257b24</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/hakuouroboteikusu-no-jidou-fookurifuto-autofork-dai-12-kai-r-257b24</guid>
+            <pubDate>Sun, 06 Dec 2026 11:22:12 GMT</pubDate>
+            <description><![CDATA[hakuou.co.jpは2026年11月11日、「ハクオウロボティクスの自動フォークリフト「AutoFork」、第12回ロボット大賞で優秀賞」と報じた。]]></description>
+            <content:encoded><![CDATA[hakuou.co.jpは2026年11月11日、「ハクオウロボティクスの自動フォークリフト「AutoFork」、第12回ロボット大賞で優秀賞」と報じた。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/hakuouroboteikusu-no-jidou-fookurifuto-autofork-dai-12-kai-r-257b24/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>ハクオウロボティクスの自動フォークリフト「AutoFork」、第12回ロボット大賞で優秀賞</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[RoboPath、戸田建設・ロボスタ共催「ROBOT FRONTIER 2027」にRPXを出展 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/robopath-toda-kensetsu-robosuta-kyousai-robot-frontier-2027-f70e2b</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/robopath-toda-kensetsu-robosuta-kyousai-robot-frontier-2027-f70e2b</guid>
+            <pubDate>Sun, 06 Dec 2026 11:20:57 GMT</pubDate>
+            <description><![CDATA[robopath.co.jpは2026年11月26日、「RoboPath、戸田建設・ロボスタ共催「ROBOT FRONTIER 2027」にRPXを出展」と報じた。]]></description>
+            <content:encoded><![CDATA[robopath.co.jpは2026年11月26日、「RoboPath、戸田建設・ロボスタ共催「ROBOT FRONTIER 2027」にRPXを出展」と報じた。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/robopath-toda-kensetsu-robosuta-kyousai-robot-frontier-2027-f70e2b/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>RoboPath、戸田建設・ロボスタ共催「ROBOT FRONTIER 2027」にRPXを出展</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[奥入瀬渓流で冬季自動運転ツアー | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/willer-oirase-keiryuu-de-touki-no-jidouunten-tsuaa-wo-23-nic-a1838a</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/willer-oirase-keiryuu-de-touki-no-jidouunten-tsuaa-wo-23-nic-a1838a</guid>
+            <pubDate>Sun, 06 Dec 2026 11:19:59 GMT</pubDate>
+            <description><![CDATA[WILLERは、2026年12月19日から2027年2月8日までのうち23日間、奥入瀬渓流を巡る無料のガイドツアーを開催すると発表しました。]]></description>
+            <content:encoded><![CDATA[WILLERは、2026年12月19日から2027年2月8日までのうち23日間、奥入瀬渓流を巡る無料のガイドツアーを開催すると発表しました。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/willer-oirase-keiryuu-de-touki-no-jidouunten-tsuaa-wo-23-nic-a1838a/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>奥入瀬渓流で冬季自動運転ツアー</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[SUPPOT新モデル、11月・12月の展示会に出展 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/somikkutoransufoomeeshon-hansou-robotto-suppot-no-shin-moder-268b4f</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/somikkutoransufoomeeshon-hansou-robotto-suppot-no-shin-moder-268b4f</guid>
+            <pubDate>Sun, 06 Dec 2026 11:19:01 GMT</pubDate>
+            <description><![CDATA[産経ニュースによると、ソミックトランスフォーメーションは、搬送ロボット「SUPPOT」の新機能搭載モデルを11月と12月の展示会で公開します。]]></description>
+            <content:encoded><![CDATA[産経ニュースによると、ソミックトランスフォーメーションは、搬送ロボット「SUPPOT」の新機能搭載モデルを11月と12月の展示会で公開します。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/somikkutoransufoomeeshon-hansou-robotto-suppot-no-shin-moder-268b4f/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>SUPPOT新モデル、11月・12月の展示会に出展</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[テックマンロボットとSSIの共同出展を産経が報道 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/tekkumanrobotto-to-ssi-nagoya-tenjikai-de-souwan-kyoudou-rob-d6ea99</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/tekkumanrobotto-to-ssi-nagoya-tenjikai-de-souwan-kyoudou-rob-d6ea99</guid>
+            <pubDate>Sun, 06 Dec 2026 11:17:40 GMT</pubDate>
+            <description><![CDATA[産経新聞は、テックマンロボットとSSIの名古屋展示会への共同出展とロボット実演を扱う記事を掲載した。]]></description>
+            <content:encoded><![CDATA[産経新聞は、テックマンロボットとSSIの名古屋展示会への共同出展とロボット実演を扱う記事を掲載した。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/tekkumanrobotto-to-ssi-nagoya-tenjikai-de-souwan-kyoudou-rob-d6ea99/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>テックマンロボットとSSIの共同出展を産経が報道</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[humanoid.guide、XPengの「IRON」を巡る価格・採算の記事を掲載 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/humanoid-guide-xpeng-no-iron-wo-meguru-kakaku-saisan-no-kiji-0da005</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/humanoid-guide-xpeng-no-iron-wo-meguru-kakaku-saisan-no-kiji-0da005</guid>
+            <pubDate>Sun, 06 Dec 2026 08:24:28 GMT</pubDate>
+            <description><![CDATA[humanoid.guideがXPengのヒューマノイド「IRON」を扱う記事を掲載した。記事の焦点は価格設定と採算性にある。本紙の既報と照らすと、事業化の評価には生産構想だけでなく、収益構造の検証が必要となる。]]></description>
+            <content:encoded><![CDATA[humanoid.guideがXPengのヒューマノイド「IRON」を扱う記事を掲載した。記事の焦点は価格設定と採算性にある。本紙の既報と照らすと、事業化の評価には生産構想だけでなく、収益構造の検証が必要となる。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/humanoid-guide-xpeng-no-iron-wo-meguru-kakaku-saisan-no-kiji-0da005/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>humanoid.guide、XPengの「IRON」を巡る価格・採算の記事を掲載</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[ピムト、東京スカイツリーで「PIMT-0」の実証を11月21日から実施 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/pimuto-toukyou-sukaitsurii-de-pimt-0-no-jisshou-wo-11-gatsu-4d72ef</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/pimuto-toukyou-sukaitsurii-de-pimt-0-no-jisshou-wo-11-gatsu-4d72ef</guid>
+            <pubDate>Sun, 06 Dec 2026 08:23:27 GMT</pubDate>
+            <description><![CDATA[tokyo-skytree.jpは2026年11月19日、「ピムト、東京スカイツリーで「PIMT-0」の実証を11月21日から実施」と報じた。]]></description>
+            <content:encoded><![CDATA[tokyo-skytree.jpは2026年11月19日、「ピムト、東京スカイツリーで「PIMT-0」の実証を11月21日から実施」と報じた。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/pimuto-toukyou-sukaitsurii-de-pimt-0-no-jisshou-wo-11-gatsu-4d72ef/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>ピムト、東京スカイツリーで「PIMT-0」の実証を11月21日から実施</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[スペースデータ、警備ロボット3台を一画面で管理する施設警備シミュレーションを開発 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/supeesudeeta-keibi-robotto-3-dai-wo-ichigamen-de-kanri-suru-c49d46</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/supeesudeeta-keibi-robotto-3-dai-wo-ichigamen-de-kanri-suru-c49d46</guid>
+            <pubDate>Sun, 06 Dec 2026 08:21:54 GMT</pubDate>
+            <description><![CDATA[dempa-times.co.jpは2026年11月10日、「スペースデータ、警備ロボット3台を一画面で管理する施設警備シミュレーションを開発」と報じた。]]></description>
+            <content:encoded><![CDATA[dempa-times.co.jpは2026年11月10日、「スペースデータ、警備ロボット3台を一画面で管理する施設警備シミュレーションを開発」と報じた。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/supeesudeeta-keibi-robotto-3-dai-wo-ichigamen-de-kanri-suru-c49d46/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>スペースデータ、警備ロボット3台を一画面で管理する施設警備シミュレーションを開発</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[シリコンデバイスの「DepthVista Helix」取り扱い開始を産経新聞が報道 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/shirikondebaisu-no-depthvista-helix-toriatsukai-kaishi-wo-sa-6256a8</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/shirikondebaisu-no-depthvista-helix-toriatsukai-kaishi-wo-sa-6256a8</guid>
+            <pubDate>Sun, 06 Dec 2026 08:20:40 GMT</pubDate>
+            <description><![CDATA[産経新聞が、シリコンデバイスによる3D深度カメラの取り扱い開始を報じた。対象製品はe-con Systemsの「DepthVista Helix」だ。報道の掲載日は2026年11月26日。]]></description>
+            <content:encoded><![CDATA[産経新聞が、シリコンデバイスによる3D深度カメラの取り扱い開始を報じた。対象製品はe-con Systemsの「DepthVista Helix」だ。報道の掲載日は2026年11月26日。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/shirikondebaisu-no-depthvista-helix-toriatsukai-kaishi-wo-sa-6256a8/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>シリコンデバイスの「DepthVista Helix」取り扱い開始を産経新聞が報道</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[３社、フィジカルAI基盤の共同検討に合意 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/j-pawaa-hitachi-makunika-ga-fijikaru-ai-kaihatsu-kiban-no-ky-163ec0</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/j-pawaa-hitachi-makunika-ga-fijikaru-ai-kaihatsu-kiban-no-ky-163ec0</guid>
+            <pubDate>Sun, 06 Dec 2026 08:19:29 GMT</pubDate>
+            <description><![CDATA[産経新聞は、電源開発、日立製作所、マクニカが重要社会インフラ分野のフィジカルAI開発基盤構築に向け、共同検討に合意したと報じた。]]></description>
+            <content:encoded><![CDATA[産経新聞は、電源開発、日立製作所、マクニカが重要社会インフラ分野のフィジカルAI開発基盤構築に向け、共同検討に合意したと報じた。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/j-pawaa-hitachi-makunika-ga-fijikaru-ai-kaihatsu-kiban-no-ky-163ec0/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>３社、フィジカルAI基盤の共同検討に合意</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[イメージワン、Galbot製「G1」を展示するロボティクスLABを本社内に開設 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/imeejiwan-galbot-sei-g1-wo-tenji-suru-roboteikusu-lab-wo-hon-11fad6</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/imeejiwan-galbot-sei-g1-wo-tenji-suru-roboteikusu-lab-wo-hon-11fad6</guid>
+            <pubDate>Sun, 06 Dec 2026 08:17:58 GMT</pubDate>
+            <description><![CDATA[イメージワンは本社内に「IMOロボティクスLAB」を開設した。Galbot製ヒューマノイド「G1」の実機展示を始め、ビッグハンズと共同で運営する。医療施設の業務を中心に、PoCなどを推進する。]]></description>
+            <content:encoded><![CDATA[イメージワンは本社内に「IMOロボティクスLAB」を開設した。Galbot製ヒューマノイド「G1」の実機展示を始め、ビッグハンズと共同で運営する。医療施設の業務を中心に、PoCなどを推進する。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/imeejiwan-galbot-sei-g1-wo-tenji-suru-roboteikusu-lab-wo-hon-11fad6/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>イメージワン、Galbot製「G1」を展示するロボティクスLABを本社内に開設</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[産経新聞、CSSホールディングスとTechMagicの取り組みを報道 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/sankeishinbun-css-hoorudingusu-to-techmagic-no-torikumi-wo-h-46c55d</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/sankeishinbun-css-hoorudingusu-to-techmagic-no-torikumi-wo-h-46c55d</guid>
+            <pubDate>Sun, 06 Dec 2026 08:16:59 GMT</pubDate>
+            <description><![CDATA[産経新聞は2026年11月20日、CSSホールディングスとTechMagicに関する記事を掲載した。本紙の関連記事では、両社の飲食運営受託サービス開始も同日付で扱っている。調理ロボットの店舗導入に加え、運営受託と開発・量産化をどう結びつけるかが論点となる。]]></description>
+            <content:encoded><![CDATA[産経新聞は2026年11月20日、CSSホールディングスとTechMagicに関する記事を掲載した。本紙の関連記事では、両社の飲食運営受託サービス開始も同日付で扱っている。調理ロボットの店舗導入に加え、運営受託と開発・量産化をどう結びつけるかが論点となる。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/sankeishinbun-css-hoorudingusu-to-techmagic-no-torikumi-wo-h-46c55d/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>産経新聞、CSSホールディングスとTechMagicの取り組みを報道</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[Saildrone、NOAAと北極圏で3カ月の無人艇ミッションを完了 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/saildrone-hokkyoku-umi-de-3-ka-gatsu-no-mujin-tei-unyou-wo-k-7a8062</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/saildrone-hokkyoku-umi-de-3-ka-gatsu-no-mujin-tei-unyou-wo-k-7a8062</guid>
+            <pubDate>Sun, 06 Dec 2026 05:11:57 GMT</pubDate>
+            <description><![CDATA[SaildroneはNOAAと実施した北極圏での3カ月のミッションを完了した。10メートルの無人艇Voyagerは約3,600海里を航行し、ベーリング海峡を2回通過した。船上発電やハイブリッド電気推進、CTD計測器の投入・回収を試した。]]></description>
+            <content:encoded><![CDATA[SaildroneはNOAAと実施した北極圏での3カ月のミッションを完了した。10メートルの無人艇Voyagerは約3,600海里を航行し、ベーリング海峡を2回通過した。船上発電やハイブリッド電気推進、CTD計測器の投入・回収を試した。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/saildrone-hokkyoku-umi-de-3-ka-gatsu-no-mujin-tei-unyou-wo-k-7a8062/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>Saildrone、NOAAと北極圏で3カ月の無人艇ミッションを完了</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[Agility RoboticsのPeggy Johnson CEO、CES 2027で基調講演へと報道 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/agility-robotics-no-peggy-johnson-ceo-ces-2027-de-kichoukoue-cd1e3a</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/agility-robotics-no-peggy-johnson-ceo-ces-2027-de-kichoukoue-cd1e3a</guid>
+            <pubDate>Sun, 06 Dec 2026 05:11:52 GMT</pubDate>
+            <description><![CDATA[Agility RoboticsのPeggy Johnson CEOがCES 2027で基調講演を行うと報じられた。講演の告知は企業の発信機会を示すが、ロボットの稼働実績を裏づけるものではない。本紙の関連記事と照らすと、今後は計画や目標と、実運用で確認された成果の区別が焦点となる。]]></description>
+            <content:encoded><![CDATA[Agility RoboticsのPeggy Johnson CEOがCES 2027で基調講演を行うと報じられた。講演の告知は企業の発信機会を示すが、ロボットの稼働実績を裏づけるものではない。本紙の関連記事と照らすと、今後は計画や目標と、実運用で確認された成果の区別が焦点となる。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/agility-robotics-no-peggy-johnson-ceo-ces-2027-de-kichoukoue-cd1e3a/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>Agility RoboticsのPeggy Johnson CEO、CES 2027で基調講演へと報道</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[Generative Bionics CEOへのインタビュー記事、roboticsandautomationnews.comが掲載 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/generative-bionics-ceo-heno-intabyuu-kiji-roboticsandautomat-d5c1e3</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/generative-bionics-ceo-heno-intabyuu-kiji-roboticsandautomat-d5c1e3</guid>
+            <pubDate>Sun, 06 Dec 2026 05:10:54 GMT</pubDate>
+            <description><![CDATA[roboticsandautomationnews.comがGenerative Bionics CEOへのインタビュー記事を掲載した。本紙の関連記事では、同社のヒューマノイド開発や訓練施設計画が扱われている。造船所でのロボット活用については、別方式の溶接自動化システムも報じられている。]]></description>
+            <content:encoded><![CDATA[roboticsandautomationnews.comがGenerative Bionics CEOへのインタビュー記事を掲載した。本紙の関連記事では、同社のヒューマノイド開発や訓練施設計画が扱われている。造船所でのロボット活用については、別方式の溶接自動化システムも報じられている。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/generative-bionics-ceo-heno-intabyuu-kiji-roboticsandautomat-d5c1e3/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>Generative Bionics CEOへのインタビュー記事、roboticsandautomationnews.comが掲載</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[積木製作の「デジタルツイン×フィジカルAI」事業始動を産経報道 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/tsumiki-seisaku-no-dejitarutsuin-x-fijikaru-ai-jigyou-shidou-cbc846</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/tsumiki-seisaku-no-dejitarutsuin-x-fijikaru-ai-jigyou-shidou-cbc846</guid>
+            <pubDate>Sun, 06 Dec 2026 05:10:38 GMT</pubDate>
+            <description><![CDATA[産経新聞が、積木製作の「デジタルツイン×フィジカルAI」事業始動を報じた。報道の対象は事業開始であり、実運用規模や導入状況を示すものではない。評価の焦点は、仮想空間での開発と実機検証がどう接続されるかにある。]]></description>
+            <content:encoded><![CDATA[産経新聞が、積木製作の「デジタルツイン×フィジカルAI」事業始動を報じた。報道の対象は事業開始であり、実運用規模や導入状況を示すものではない。評価の焦点は、仮想空間での開発と実機検証がどう接続されるかにある。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/tsumiki-seisaku-no-dejitarutsuin-x-fijikaru-ai-jigyou-shidou-cbc846/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>積木製作の「デジタルツイン×フィジカルAI」事業始動を産経報道</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[パナソニックHD、現場起点のフィジカルAI研究を加速 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/panasonikku-hd-genba-de-tsukau-physical-ai-no-kenkyuukaihats-333880</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/panasonikku-hd-genba-de-tsukau-physical-ai-no-kenkyuukaihats-333880</guid>
+            <pubDate>Sun, 06 Dec 2026 05:10:06 GMT</pubDate>
+            <description><![CDATA[パナソニックホールディングスは、技術戦略の重要な方向性として「現場起点のフィジカルAI」の研究開発を加速すると発表したと、産経新聞が報じた。]]></description>
+            <content:encoded><![CDATA[パナソニックホールディングスは、技術戦略の重要な方向性として「現場起点のフィジカルAI」の研究開発を加速すると発表したと、産経新聞が報じた。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/panasonikku-hd-genba-de-tsukau-physical-ai-no-kenkyuukaihats-333880/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>パナソニックHD、現場起点のフィジカルAI研究を加速</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[Thinkerの藤本CEO、富士通UIS主催の関西イベントに登壇へ | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/thinker-no-fujimoto-ceo-fujitsuu-uis-shusai-no-kansai-ibento-ba2d08</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/thinker-no-fujimoto-ceo-fujitsuu-uis-shusai-no-kansai-ibento-ba2d08</guid>
+            <pubDate>Sun, 06 Dec 2026 05:08:57 GMT</pubDate>
+            <description><![CDATA[記事の掲載日は2026年11月19日で、イベントは11月25日に京都市で開催予定とされる。登壇の事実だけでは、講演内容や技術導入の進展までは判断できない。]]></description>
+            <content:encoded><![CDATA[記事の掲載日は2026年11月19日で、イベントは11月25日に京都市で開催予定とされる。登壇の事実だけでは、講演内容や技術導入の進展までは判断できない。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/thinker-no-fujimoto-ceo-fujitsuu-uis-shusai-no-kansai-ibento-ba2d08/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>Thinkerの藤本CEO、富士通UIS主催の関西イベントに登壇へ</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[HPI、日本政策金融公庫から1,000万円の融資を受ける | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/hpi-nippon-seisaku-kinyuukouko-kara-1-000-man-en-no-yuushi-w-62f869</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/hpi-nippon-seisaku-kinyuukouko-kara-1-000-man-en-no-yuushi-w-62f869</guid>
+            <pubDate>Sun, 06 Dec 2026 05:07:59 GMT</pubDate>
+            <description><![CDATA[prtimes.jpは2026年11月6日、「HPI、日本政策金融公庫から1,000万円の融資を受ける」と報じた。]]></description>
+            <content:encoded><![CDATA[prtimes.jpは2026年11月6日、「HPI、日本政策金融公庫から1,000万円の融資を受ける」と報じた。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/hpi-nippon-seisaku-kinyuukouko-kara-1-000-man-en-no-yuushi-w-62f869/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>HPI、日本政策金融公庫から1,000万円の融資を受ける</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[TIER IV、レベル4自動運転向け120度広角カメラ2機種を追加 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/tier-iv-reberu-4-jidouunten-muke-120-do-koukaku-kamera-2-kis-4851c3</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/tier-iv-reberu-4-jidouunten-muke-120-do-koukaku-kamera-2-kis-4851c3</guid>
+            <pubDate>Sun, 06 Dec 2026 05:07:58 GMT</pubDate>
+            <description><![CDATA[TIER IVは2026年9月30日、MPカメラシリーズに120度広角モデル「C1-120MP」「C2-120MP」を追加した。近距離を広角、遠距離を狭角カメラで捉える構成を提案し、搭載カメラの台数抑制を目指す。アスメックは同日から2機種の取り扱いを開始したと、11月6日付の発表で明らかにした。]]></description>
+            <content:encoded><![CDATA[TIER IVは2026年9月30日、MPカメラシリーズに120度広角モデル「C1-120MP」「C2-120MP」を追加した。近距離を広角、遠距離を狭角カメラで捉える構成を提案し、搭載カメラの台数抑制を目指す。アスメックは同日から2機種の取り扱いを開始したと、11月6日付の発表で明らかにした。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/tier-iv-reberu-4-jidouunten-muke-120-do-koukaku-kamera-2-kis-4851c3/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>TIER IV、レベル4自動運転向け120度広角カメラ2機種を追加</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[佐賀市、自動運転バスの有償実証を開始　全区間をレベル4相当で運行 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/sagashi-jidouunten-basu-no-yuushou-jisshou-wo-kaishi-zenkuka-f2ed85</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/sagashi-jidouunten-basu-no-yuushou-jisshou-wo-kaishi-zenkuka-f2ed85</guid>
+            <pubDate>Sun, 06 Dec 2026 05:06:59 GMT</pubDate>
+            <description><![CDATA[prtimes.jpは2026年11月20日、「佐賀市、自動運転バスの有償実証を開始 全区間をレベル4相当で運行」と報じた。]]></description>
+            <content:encoded><![CDATA[prtimes.jpは2026年11月20日、「佐賀市、自動運転バスの有償実証を開始 全区間をレベル4相当で運行」と報じた。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/sagashi-jidouunten-basu-no-yuushou-jisshou-wo-kaishi-zenkuka-f2ed85/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>佐賀市、自動運転バスの有償実証を開始　全区間をレベル4相当で運行</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[Idein代表、Physical AIと半導体産業を扱うイベントに登壇へと産経報道 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/idein-daihyou-physical-ai-to-handoutaisangyou-wo-atsukau-ibe-1bbb82</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/idein-daihyou-physical-ai-to-handoutaisangyou-wo-atsukau-ibe-1bbb82</guid>
+            <pubDate>Sun, 06 Dec 2026 05:06:38 GMT</pubDate>
+            <description><![CDATA[産経新聞は、Idein代表の中村晃一氏がイベントに登壇すると報じた。イベントのテーマはPhysical AIと半導体産業の関係だ。報道の抜粋からは、登壇内容や具体的な提案は確認できない。]]></description>
+            <content:encoded><![CDATA[産経新聞は、Idein代表の中村晃一氏がイベントに登壇すると報じた。イベントのテーマはPhysical AIと半導体産業の関係だ。報道の抜粋からは、登壇内容や具体的な提案は確認できない。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/idein-daihyou-physical-ai-to-handoutaisangyou-wo-atsukau-ibe-1bbb82/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>Idein代表、Physical AIと半導体産業を扱うイベントに登壇へと産経報道</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[Samsung、韓国でAI RANプロジェクトを推進 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/samsung-kt-sk-terekomu-to-kankoku-no-ai-ran-purojiekuto-wo-s-bd3d2c</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/samsung-kt-sk-terekomu-to-kankoku-no-ai-ran-purojiekuto-wo-s-bd3d2c</guid>
+            <pubDate>Sun, 06 Dec 2026 02:08:32 GMT</pubDate>
+            <description><![CDATA[産経新聞は、Samsungが韓国でAI RANプロジェクトを進めると発表したと報じた。]]></description>
+            <content:encoded><![CDATA[産経新聞は、Samsungが韓国でAI RANプロジェクトを進めると発表したと報じた。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/samsung-kt-sk-terekomu-to-kankoku-no-ai-ran-purojiekuto-wo-s-bd3d2c/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>Samsung、韓国でAI RANプロジェクトを推進</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[北京で第2回世界ヒューマノイドロボット競技大会の開会式 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/pekin-de-dai-2-kai-sekai-hyuumanoidorobotto-kyougitaikai-no-1ea044</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/pekin-de-dai-2-kai-sekai-hyuumanoidorobotto-kyougitaikai-no-1ea044</guid>
+            <pubDate>Sun, 06 Dec 2026 02:06:37 GMT</pubDate>
+            <description><![CDATA[第2回世界ヒューマノイドロボット競技大会の開会式が北京で開かれた。新華社によると、参加は16カ国の666チーム、ロボットは2,056台。大会では工場やホテルなど実環境での競技も予定されている。]]></description>
+            <content:encoded><![CDATA[第2回世界ヒューマノイドロボット競技大会の開会式が北京で開かれた。新華社によると、参加は16カ国の666チーム、ロボットは2,056台。大会では工場やホテルなど実環境での競技も予定されている。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/pekin-de-dai-2-kai-sekai-hyuumanoidorobotto-kyougitaikai-no-1ea044/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>北京で第2回世界ヒューマノイドロボット競技大会の開会式</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[Embotech、BMW工場での自動運転車100万回移動から運用上の教訓を説明 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/embotech-bmw-koujou-deno-jidouunten-kuruma-100-mankai-idou-k-0a9fee</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/embotech-bmw-koujou-deno-jidouunten-kuruma-100-mankai-idou-k-0a9fee</guid>
+            <pubDate>Sun, 06 Dec 2026 01:52:27 GMT</pubDate>
+            <description><![CDATA[EmbotechがBMW Groupの工場で累計100万回を超えた自動運転車移動の運用課題と対応策を説明した。対象はDingolfing、Leipzig、Regensburg、Oxfordの4拠点で、BMW Groupは日平均約3,500回の移動を公表している。運用ではセンサーやネットワークの異常、更新・校正への対応が焦点となる。]]></description>
+            <content:encoded><![CDATA[EmbotechがBMW Groupの工場で累計100万回を超えた自動運転車移動の運用課題と対応策を説明した。対象はDingolfing、Leipzig、Regensburg、Oxfordの4拠点で、BMW Groupは日平均約3,500回の移動を公表している。運用ではセンサーやネットワークの異常、更新・校正への対応が焦点となる。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/embotech-bmw-koujou-deno-jidouunten-kuruma-100-mankai-idou-k-0a9fee/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>Embotech、BMW工場での自動運転車100万回移動から運用上の教訓を説明</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[ＳＯＭＰＯとＮＴＴ、介護ＡＩで協定 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/sompo-hoorudingusu-to-ntt-kaigo-bunya-no-fijikaru-ai-jissou-0a82ed</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/sompo-hoorudingusu-to-ntt-kaigo-bunya-no-fijikaru-ai-jissou-0a82ed</guid>
+            <pubDate>Sun, 06 Dec 2026 01:51:22 GMT</pubDate>
+            <description><![CDATA[産経新聞は、ＳＯＭＰＯホールディングスとＮＴＴが介護分野でフィジカルＡＩの社会実装を進める協定を結んだと報じた。]]></description>
+            <content:encoded><![CDATA[産経新聞は、ＳＯＭＰＯホールディングスとＮＴＴが介護分野でフィジカルＡＩの社会実装を進める協定を結んだと報じた。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/sompo-hoorudingusu-to-ntt-kaigo-bunya-no-fijikaru-ai-jissou-0a82ed/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>ＳＯＭＰＯとＮＴＴ、介護ＡＩで協定</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[産経新聞、「PIMT-0」の保険提供を報道 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/sonpo-japan-pimt-0-muke-hoken-wo-teikyou-narita-kokusaikuuko-85b2c8</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/sonpo-japan-pimt-0-muke-hoken-wo-teikyou-narita-kokusaikuuko-85b2c8</guid>
+            <pubDate>Sun, 06 Dec 2026 01:48:40 GMT</pubDate>
+            <description><![CDATA[産経新聞は、成田国際空港で3台の運用が始まる移動型無人販売ロボット「PIMT-0」に関する保険提供を報じた。]]></description>
+            <content:encoded><![CDATA[産経新聞は、成田国際空港で3台の運用が始まる移動型無人販売ロボット「PIMT-0」に関する保険提供を報じた。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/sonpo-japan-pimt-0-muke-hoken-wo-teikyou-narita-kokusaikuuko-85b2c8/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>産経新聞、「PIMT-0」の保険提供を報道</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[newmoとKDDI、自動運転タクシーで提携 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/kddi-to-newmo-jidouunten-takushii-de-shihon-gyoumuteikei-202-a74eac</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/kddi-to-newmo-jidouunten-takushii-de-shihon-gyoumuteikei-202-a74eac</guid>
+            <pubDate>Sun, 06 Dec 2026 01:47:54 GMT</pubDate>
+            <description><![CDATA[産経新聞は、newmoとKDDIが自動運転タクシーの社会実装に向けて提携したと報じた。]]></description>
+            <content:encoded><![CDATA[産経新聞は、newmoとKDDIが自動運転タクシーの社会実装に向けて提携したと報じた。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/kddi-to-newmo-jidouunten-takushii-de-shihon-gyoumuteikei-202-a74eac/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>newmoとKDDI、自動運転タクシーで提携</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[WIRED.jp、“光”で計算する新世代チップを報道 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/wired-jp-hikari-de-keisan-suru-shinsedai-chippu-wo-houdou-0a535a</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/wired-jp-hikari-de-keisan-suru-shinsedai-chippu-wo-houdou-0a535a</guid>
+            <pubDate>Sun, 06 Dec 2026 01:46:56 GMT</pubDate>
+            <description><![CDATA[WIRED.jpが新世代チップを扱う記事を掲載した。記事はAIのエネルギー問題を主題に掲げている。本紙の分析では、関連する計算基盤の報道と区別して読む。]]></description>
+            <content:encoded><![CDATA[WIRED.jpが新世代チップを扱う記事を掲載した。記事はAIのエネルギー問題を主題に掲げている。本紙の分析では、関連する計算基盤の報道と区別して読む。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/wired-jp-hikari-de-keisan-suru-shinsedai-chippu-wo-houdou-0a535a/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>WIRED.jp、“光”で計算する新世代チップを報道</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[Seeed Studio、reBotとSO-ARM101向けの試験管操作教育キットを掲載 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/seeed-studio-rebot-to-so-arm101-muke-no-shikenkan-sousa-kyou-5270a8</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/seeed-studio-rebot-to-so-arm101-muke-no-shikenkan-sousa-kyou-5270a8</guid>
+            <pubDate>Sat, 05 Dec 2026 22:40:46 GMT</pubDate>
+            <description><![CDATA[Seeed Studioは、ロボットのSim-to-Real学習に使う試験管操作教育キットを掲載した。遠心管と黄色のチューブラックを用い、reBotとSO-ARM101向けの卓上操作課題を構成する。NVIDIA Isaac Sim上のシミュレーションと実機で、把持やピックアンドプレースを扱う。]]></description>
+            <content:encoded><![CDATA[Seeed Studioは、ロボットのSim-to-Real学習に使う試験管操作教育キットを掲載した。遠心管と黄色のチューブラックを用い、reBotとSO-ARM101向けの卓上操作課題を構成する。NVIDIA Isaac Sim上のシミュレーションと実機で、把持やピックアンドプレースを扱う。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/seeed-studio-rebot-to-so-arm101-muke-no-shikenkan-sousa-kyou-5270a8/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>Seeed Studio、reBotとSO-ARM101向けの試験管操作教育キットを掲載</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+    </channel>
+</rss>
