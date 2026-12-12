@@ -1,0 +1,529 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>AI・ロボティクス技術ニュース RSS</title>
+        <link>https://takashinnosuke.github.io/slack_AI_news_bot/</link>
+        <description>AI・ロボティクスに関連するテック情報やニュースをまとめたRSSフィード</description>
+        <lastBuildDate>Sat, 12 Dec 2026 12:01:07 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>takashinnosuke/slack_AI_news_bot</generator>
+        <language>ja</language>
+        <image>
+            <title>AI・ロボティクス技術ニュース RSS</title>
+            <url>https://takashinnosuke.github.io/slack_AI_news_bot/images/icon.png</url>
+            <link>https://takashinnosuke.github.io/slack_AI_news_bot/</link>
+        </image>
+        <copyright>takashinnosuke/slack_AI_news_bot</copyright>
+        <atom:link href="https://takashinnosuke.github.io/slack_AI_news_bot/feeds/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[エヌビディア、半導体の所在・利用者を把握する対策を強化へ　NHK報道 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/enubidia-handoutai-no-shozai-riyousha-wo-haaku-suru-taisaku-6d34c4</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/enubidia-handoutai-no-shozai-riyousha-wo-haaku-suru-taisaku-6d34c4</guid>
+            <pubDate>Sat, 12 Dec 2026 11:06:48 GMT</pubDate>
+            <description><![CDATA[NHKは2026年12月11日、エヌビディアが半導体の不正流出疑惑を受けて対策を強化すると報じた。一部の半導体では、同社が所有権を保持し、所在や利用者を把握する仕組みをとる。対策の対象範囲や所在を確認する具体的な方法は、提供された記事本文からは確認できない。]]></description>
+            <content:encoded><![CDATA[NHKは2026年12月11日、エヌビディアが半導体の不正流出疑惑を受けて対策を強化すると報じた。一部の半導体では、同社が所有権を保持し、所在や利用者を把握する仕組みをとる。対策の対象範囲や所在を確認する具体的な方法は、提供された記事本文からは確認できない。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/enubidia-handoutai-no-shozai-riyousha-wo-haaku-suru-taisaku-6d34c4/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>エヌビディア、半導体の所在・利用者を把握する対策を強化へ　NHK報道</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[セミコン・ジャパンで日本の半導体装置・素材技術を展示、読売新聞が報道 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/semikon-japan-de-nippon-no-handoutai-souchi-sozai-gijutsu-wo-2455fc</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/semikon-japan-de-nippon-no-handoutai-souchi-sozai-gijutsu-wo-2455fc</guid>
+            <pubDate>Sat, 12 Dec 2026 11:06:47 GMT</pubDate>
+            <description><![CDATA[読売新聞は2026年12月12日、「セミコン・ジャパンで日本の半導体装置・素材技術を展示、読売新聞が報道」と報じた。]]></description>
+            <content:encoded><![CDATA[読売新聞は2026年12月12日、「セミコン・ジャパンで日本の半導体装置・素材技術を展示、読売新聞が報道」と報じた。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/semikon-japan-de-nippon-no-handoutai-souchi-sozai-gijutsu-wo-2455fc/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>セミコン・ジャパンで日本の半導体装置・素材技術を展示、読売新聞が報道</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[Yahoo Finance、Wells FargoのTesla評価を扱う記事を掲載 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/yahoo-finance-wells-fargo-no-tesla-hyouka-wo-atsukau-kiji-wo-ca30f9</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/yahoo-finance-wells-fargo-no-tesla-hyouka-wo-atsukau-kiji-wo-ca30f9</guid>
+            <pubDate>Sat, 12 Dec 2026 08:19:16 GMT</pubDate>
+            <description><![CDATA[finance.yahoo.comは2026年12月11日、Wells FargoとTeslaを扱う記事を掲載した。記事掲載は、Teslaの技術計画や事業実績を示す一次資料とは異なる。評価記事と、特許・制度を扱う報道の証拠範囲を分けて読む必要がある。]]></description>
+            <content:encoded><![CDATA[finance.yahoo.comは2026年12月11日、Wells FargoとTeslaを扱う記事を掲載した。記事掲載は、Teslaの技術計画や事業実績を示す一次資料とは異なる。評価記事と、特許・制度を扱う報道の証拠範囲を分けて読む必要がある。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/yahoo-finance-wells-fargo-no-tesla-hyouka-wo-atsukau-kiji-wo-ca30f9/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>Yahoo Finance、Wells FargoのTesla評価を扱う記事を掲載</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[ロボスタ、Bitcoin Japanのロボット領域進出を扱う記事掲載 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/bitcoin-japan-no-ubtech-dokusenhanbai-no-nerai-robosuta-ga-i-33c8be</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/bitcoin-japan-no-ubtech-dokusenhanbai-no-nerai-robosuta-ga-i-33c8be</guid>
+            <pubDate>Sat, 12 Dec 2026 04:48:05 GMT</pubDate>
+            <description><![CDATA[ロボスタは12月11日、Bitcoin Japanがロボット領域に進出する背景を扱った取材記事を掲載した。]]></description>
+            <content:encoded><![CDATA[ロボスタは12月11日、Bitcoin Japanがロボット領域に進出する背景を扱った取材記事を掲載した。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/bitcoin-japan-no-ubtech-dokusenhanbai-no-nerai-robosuta-ga-i-33c8be/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>ロボスタ、Bitcoin Japanのロボット領域進出を扱う記事掲載</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[Bloomberg、Amazonのヒューマノイドロボットを扱う番組を掲載 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/bloomberg-amazon-no-hyuumanoidorobotto-wo-atsukau-bangumi-wo-0240e8</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/bloomberg-amazon-no-hyuumanoidorobotto-wo-atsukau-bangumi-wo-0240e8</guid>
+            <pubDate>Sat, 12 Dec 2026 01:52:21 GMT</pubDate>
+            <description><![CDATA[Bloombergが2026年12月11日、「Watch Power On: Amazon’s Bet on Humanoid Robots」を掲載した。提供資料から確認できるのは掲載と題名である。Amazonの計画やロボットの仕様、導入規模は確認できない。]]></description>
+            <content:encoded><![CDATA[Bloombergが2026年12月11日、「Watch Power On: Amazon’s Bet on Humanoid Robots」を掲載した。提供資料から確認できるのは掲載と題名である。Amazonの計画やロボットの仕様、導入規模は確認できない。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/bloomberg-amazon-no-hyuumanoidorobotto-wo-atsukau-bangumi-wo-0240e8/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>Bloomberg、Amazonのヒューマノイドロボットを扱う番組を掲載</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[The Robot Report、LatentWorlds AIが登場するポッドキャスト第274回を掲載 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/the-robot-report-latentworlds-ai-ga-toujou-suru-poddokyasuto-42b24b</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/the-robot-report-latentworlds-ai-ga-toujou-suru-poddokyasuto-42b24b</guid>
+            <pubDate>Sat, 12 Dec 2026 01:51:34 GMT</pubDate>
+            <description><![CDATA[The Robot Reportがポッドキャスト第274回を掲載した。番組にはLatentWorlds AIの共同創業者兼CTOが登場する。掲載情報だけでは、同社の製品や導入実績は確認できない。]]></description>
+            <content:encoded><![CDATA[The Robot Reportがポッドキャスト第274回を掲載した。番組にはLatentWorlds AIの共同創業者兼CTOが登場する。掲載情報だけでは、同社の製品や導入実績は確認できない。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/the-robot-report-latentworlds-ai-ga-toujou-suru-poddokyasuto-42b24b/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>The Robot Report、LatentWorlds AIが登場するポッドキャスト第274回を掲載</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[Bloomberg、SKのCheyに関するインタビュー記事を掲載 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/bloomberg-sk-no-chey-ni-kansu-ru-intabyuu-kiji-wo-keisai-5bfe2e</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/bloomberg-sk-no-chey-ni-kansu-ru-intabyuu-kiji-wo-keisai-5bfe2e</guid>
+            <pubDate>Sat, 12 Dec 2026 01:50:24 GMT</pubDate>
+            <description><![CDATA[BloombergがSKのCheyに関するインタビュー記事を掲載した。提供された情報は記事の見出しと短い抜粋に限られる。発言の詳細や需要予測の根拠は、この資料だけでは評価できない。]]></description>
+            <content:encoded><![CDATA[BloombergがSKのCheyに関するインタビュー記事を掲載した。提供された情報は記事の見出しと短い抜粋に限られる。発言の詳細や需要予測の根拠は、この資料だけでは評価できない。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/bloomberg-sk-no-chey-ni-kansu-ru-intabyuu-kiji-wo-keisai-5bfe2e/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>Bloomberg、SKのCheyに関するインタビュー記事を掲載</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[roboticsandautomationnews、AMC Robotics CEOのインタビュー記事を掲載 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/roboticsandautomationnews-amc-robotics-ceo-no-intabyuu-kiji-6431c5</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/roboticsandautomationnews-amc-robotics-ceo-no-intabyuu-kiji-6431c5</guid>
+            <pubDate>Sat, 12 Dec 2026 01:49:29 GMT</pubDate>
+            <description><![CDATA[roboticsandautomationnewsが2026年12月11日、AMC RoboticsのCEOへのインタビュー記事を掲載した。記事掲載という出来事を扱い、インタビューの発言内容や製品情報は本稿では取り上げない。本紙は、同媒体による過去のCTOインタビューとの掲載上の連続性を確認する。]]></description>
+            <content:encoded><![CDATA[roboticsandautomationnewsが2026年12月11日、AMC RoboticsのCEOへのインタビュー記事を掲載した。記事掲載という出来事を扱い、インタビューの発言内容や製品情報は本稿では取り上げない。本紙は、同媒体による過去のCTOインタビューとの掲載上の連続性を確認する。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/roboticsandautomationnews-amc-robotics-ceo-no-intabyuu-kiji-6431c5/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>roboticsandautomationnews、AMC Robotics CEOのインタビュー記事を掲載</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[北京のヒューマノイドロボット規制の動きをBloombergが報道 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/pekin-no-hyuumanoidorobotto-kisei-no-ugoki-wo-bloomberg-ga-h-35ad3b</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/pekin-no-hyuumanoidorobotto-kisei-no-ugoki-wo-bloomberg-ga-h-35ad3b</guid>
+            <pubDate>Sat, 12 Dec 2026 01:48:08 GMT</pubDate>
+            <description><![CDATA[Bloombergが北京に関するヒューマノイドロボット規制の動きを報じた。提供された情報は記事の見出しと掲載日に限られる。規制の内容や手続きは確認できない。]]></description>
+            <content:encoded><![CDATA[Bloombergが北京に関するヒューマノイドロボット規制の動きを報じた。提供された情報は記事の見出しと掲載日に限られる。規制の内容や手続きは確認できない。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/pekin-no-hyuumanoidorobotto-kisei-no-ugoki-wo-bloomberg-ga-h-35ad3b/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>北京のヒューマノイドロボット規制の動きをBloombergが報道</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[Calderを扱う記事を36Krが掲載 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/calder-wo-atsukau-kiji-wo-36kr-ga-keisai-785ebb</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/calder-wo-atsukau-kiji-wo-36kr-ga-keisai-785ebb</guid>
+            <pubDate>Fri, 11 Dec 2026 23:06:39 GMT</pubDate>
+            <description><![CDATA[36KrがCalderに関する記事を掲載した。掲載日は2019年5月13日。提供資料は見出しと掲載情報に限られる。]]></description>
+            <content:encoded><![CDATA[36KrがCalderに関する記事を掲載した。掲載日は2019年5月13日。提供資料は見出しと掲載情報に限られる。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/calder-wo-atsukau-kiji-wo-36kr-ga-keisai-785ebb/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>Calderを扱う記事を36Krが掲載</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[日本政府案、2035年度までにAIデータセンター容量20GW超を目標 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/nihonseifu-ai-deetasentaa-youryou-wo-2035-nendo-madeni-20gw-5f114e</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/nihonseifu-ai-deetasentaa-youryou-wo-2035-nendo-madeni-20gw-5f114e</guid>
+            <pubDate>Fri, 11 Dec 2026 22:55:33 GMT</pubDate>
+            <description><![CDATA[ロイターによると、日本政府の成長戦略実行計画案は、2035年度までにAIデータセンターの容量を20GW超増やす目標を掲げた。]]></description>
+            <content:encoded><![CDATA[ロイターによると、日本政府の成長戦略実行計画案は、2035年度までにAIデータセンターの容量を20GW超増やす目標を掲げた。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/nihonseifu-ai-deetasentaa-youryou-wo-2035-nendo-madeni-20gw-5f114e/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>日本政府案、2035年度までにAIデータセンター容量20GW超を目標</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[DHL Supply Chain、Oxa、Applied EVがヒースロー空港で自律手荷物搬送の検証を進展 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/dhl-supply-chain-oxa-applied-ev-ga-hiisuroo-kuukou-de-jirits-b06c4f</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/dhl-supply-chain-oxa-applied-ev-ga-hiisuroo-kuukou-de-jirits-b06c4f</guid>
+            <pubDate>Fri, 11 Dec 2026 22:54:04 GMT</pubDate>
+            <description><![CDATA[DHL Supply Chain、Oxa、Applied EVがヒースロー空港のエアサイドで自律物流計画の次段階に進む。Applied EV製「Blanc Robot」にOxaの自動運転システム「Oxa NexSys」を搭載し、実環境で検証する。対象には大型・規格外手荷物の搬送が含まれる。商用展開の全面開始を示す発表ではない。]]></description>
+            <content:encoded><![CDATA[DHL Supply Chain、Oxa、Applied EVがヒースロー空港のエアサイドで自律物流計画の次段階に進む。Applied EV製「Blanc Robot」にOxaの自動運転システム「Oxa NexSys」を搭載し、実環境で検証する。対象には大型・規格外手荷物の搬送が含まれる。商用展開の全面開始を示す発表ではない。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/dhl-supply-chain-oxa-applied-ev-ga-hiisuroo-kuukou-de-jirits-b06c4f/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>DHL Supply Chain、Oxa、Applied EVがヒースロー空港で自律手荷物搬送の検証を進展</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[Augmentus、ロボットプログラミングソフト「AutoPath」の7日間無料トライアルを開始 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/augmentus-robottopuroguramingusofuto-autopath-no-7-nichikan-e8d10a</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/augmentus-robottopuroguramingusofuto-autopath-no-7-nichikan-e8d10a</guid>
+            <pubDate>Fri, 11 Dec 2026 22:51:50 GMT</pubDate>
+            <description><![CDATA[Augmentusが、ロボットプログラミングソフト「AutoPath」の7日間無料トライアルを導入した。CADまたはSTEPファイルと製造タスクの説明を使い、ロボット経路の生成などを試せる。対象は、部品変更が頻繁な多品種製造の工程だ。]]></description>
+            <content:encoded><![CDATA[Augmentusが、ロボットプログラミングソフト「AutoPath」の7日間無料トライアルを導入した。CADまたはSTEPファイルと製造タスクの説明を使い、ロボット経路の生成などを試せる。対象は、部品変更が頻繁な多品種製造の工程だ。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/augmentus-robottopuroguramingusofuto-autopath-no-7-nichikan-e8d10a/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>Augmentus、ロボットプログラミングソフト「AutoPath」の7日間無料トライアルを開始</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[レンセラー工科大学研究者のロボット制御研究をRobotics &amp;amp; Automation Newsが報道 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/renseraa-koukadaigaku-kenkyuusha-no-robotto-seigyokenkyuu-wo-f64adc</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/renseraa-koukadaigaku-kenkyuusha-no-robotto-seigyokenkyuu-wo-f64adc</guid>
+            <pubDate>Fri, 11 Dec 2026 22:51:30 GMT</pubDate>
+            <description><![CDATA[Robotics &amp;amp; Automation Newsがレンセラー工科大学研究者の研究を報じた。対象はロボット制御に関する研究である。一次情報が示されていないため、研究の実証状況や適用範囲は評価できない。]]></description>
+            <content:encoded><![CDATA[Robotics &amp;amp; Automation Newsがレンセラー工科大学研究者の研究を報じた。対象はロボット制御に関する研究である。一次情報が示されていないため、研究の実証状況や適用範囲は評価できない。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/renseraa-koukadaigaku-kenkyuusha-no-robotto-seigyokenkyuu-wo-f64adc/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>レンセラー工科大学研究者のロボット制御研究をRobotics &amp;amp; Automation Newsが報道</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[日経クロステック、サムスンのCESでのヒューマノイド公開可能性を報道 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/nikkei-kurosutekku-samusun-no-ces-deno-hyuumanoido-koukaikan-cdb6a9</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/nikkei-kurosutekku-samusun-no-ces-deno-hyuumanoido-koukaikan-cdb6a9</guid>
+            <pubDate>Fri, 11 Dec 2026 22:50:09 GMT</pubDate>
+            <description><![CDATA[日経クロステックが、サムスンのCESでのヒューマノイド公開の可能性を報じた。提供された情報は記事の見出しと掲載日で、公式発表や実機仕様は確認できない。報道上の可能性と、発表・実装の確認を分けて読む必要がある。]]></description>
+            <content:encoded><![CDATA[日経クロステックが、サムスンのCESでのヒューマノイド公開の可能性を報じた。提供された情報は記事の見出しと掲載日で、公式発表や実機仕様は確認できない。報道上の可能性と、発表・実装の確認を分けて読む必要がある。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/nikkei-kurosutekku-samusun-no-ces-deno-hyuumanoido-koukaikan-cdb6a9/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>日経クロステック、サムスンのCESでのヒューマノイド公開可能性を報道</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[自動運転の走行データ共有を巡る国主導の仕組み構築、jidounten-labが報道 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/jidouunten-no-soukou-deeta-kyouyuu-wo-meguru-kunishudou-no-s-e974a0</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/jidouunten-no-soukou-deeta-kyouyuu-wo-meguru-kunishudou-no-s-e974a0</guid>
+            <pubDate>Fri, 11 Dec 2026 22:47:48 GMT</pubDate>
+            <description><![CDATA[自動運転の走行データ共有に関する国主導の仕組み構築を、jidounten-labが報じた。本紙の関連記事では、自動運転の運行や港湾安全支援で、実世界のデータに関わる取り組みを扱ってきた。共有を実装する際は、データの扱い方と個別の現場での利用条件を分けて検討する必要がある。]]></description>
+            <content:encoded><![CDATA[自動運転の走行データ共有に関する国主導の仕組み構築を、jidounten-labが報じた。本紙の関連記事では、自動運転の運行や港湾安全支援で、実世界のデータに関わる取り組みを扱ってきた。共有を実装する際は、データの扱い方と個別の現場での利用条件を分けて検討する必要がある。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/jidouunten-no-soukou-deeta-kyouyuu-wo-meguru-kunishudou-no-s-e974a0/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>自動運転の走行データ共有を巡る国主導の仕組み構築、jidounten-labが報道</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[response.jp、BMW「iX5」の海外試乗記事を掲載 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/response-jp-bmw-ix5-no-kaigai-shijouki-koto-wo-keisai-ed0a8f</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/response-jp-bmw-ix5-no-kaigai-shijouki-koto-wo-keisai-ed0a8f</guid>
+            <pubDate>Fri, 11 Dec 2026 22:41:13 GMT</pubDate>
+            <description><![CDATA[response.jpがBMW「iX5」の海外試乗記事を掲載した。本件は新型車の公式発表ではなく、媒体による試乗記事の掲載である。試乗記事の評価と、車両の性能や導入効果を示す一次資料は分けて扱う必要がある。]]></description>
+            <content:encoded><![CDATA[response.jpがBMW「iX5」の海外試乗記事を掲載した。本件は新型車の公式発表ではなく、媒体による試乗記事の掲載である。試乗記事の評価と、車両の性能や導入効果を示す一次資料は分けて扱う必要がある。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/response-jp-bmw-ix5-no-kaigai-shijouki-koto-wo-keisai-ed0a8f/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>response.jp、BMW「iX5」の海外試乗記事を掲載</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[日産、新型「スカイライン」の先行披露会を12月14日17時から開催　ライブ配信も予定 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/nissan-shingata-sukairain-no-senkou-hiroukai-wo-12-gatsu-14-77a38b</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/nissan-shingata-sukairain-no-senkou-hiroukai-wo-12-gatsu-14-77a38b</guid>
+            <pubDate>Fri, 11 Dec 2026 22:40:36 GMT</pubDate>
+            <description><![CDATA[response.jpは2026年12月11日、「日産、新型「スカイライン」の先行披露会を12月14日17時から開催 ライブ配信も予定」と報じた。]]></description>
+            <content:encoded><![CDATA[response.jpは2026年12月11日、「日産、新型「スカイライン」の先行披露会を12月14日17時から開催 ライブ配信も予定」と報じた。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/nissan-shingata-sukairain-no-senkou-hiroukai-wo-12-gatsu-14-77a38b/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>日産、新型「スカイライン」の先行披露会を12月14日17時から開催　ライブ配信も予定</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[Rapidus、「Rapidus DREAM」を発表　デジタルツインで設計と製造を連携 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/rapidus-rapidus-dream-wo-happyou-dejitarutsuin-de-sekkei-to-bd276d</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/rapidus-rapidus-dream-wo-happyou-dejitarutsuin-de-sekkei-to-bd276d</guid>
+            <pubDate>Fri, 11 Dec 2026 22:38:58 GMT</pubDate>
+            <description><![CDATA[Rapidusは2026年12月9日、半導体製造向け統合プラットフォーム「Rapidus DREAM」を発表した。製造シミュレーションとデジタルツインを組み合わせ、設計と製造条件の最適化や工場運用の事前検証を目指す。千歳のIIM-1では、製造現場のデータをAIとデジタルツインに戻す学習ループを構築中だ。]]></description>
+            <content:encoded><![CDATA[Rapidusは2026年12月9日、半導体製造向け統合プラットフォーム「Rapidus DREAM」を発表した。製造シミュレーションとデジタルツインを組み合わせ、設計と製造条件の最適化や工場運用の事前検証を目指す。千歳のIIM-1では、製造現場のデータをAIとデジタルツインに戻す学習ループを構築中だ。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/rapidus-rapidus-dream-wo-happyou-dejitarutsuin-de-sekkei-to-bd276d/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>Rapidus、「Rapidus DREAM」を発表　デジタルツインで設計と製造を連携</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[ITmedia、Rapidusの情報発信を扱う論説を掲載 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/itmedia-rapidus-no-jouhouhasshin-wo-atsukau-ronsetsu-wo-keis-d63501</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/itmedia-rapidus-no-jouhouhasshin-wo-atsukau-ronsetsu-wo-keis-d63501</guid>
+            <pubDate>Fri, 11 Dec 2026 22:38:29 GMT</pubDate>
+            <description><![CDATA[ITmediaのEE Times JapanがRapidusの情報発信を扱う論説を掲載した。掲載日は2026年12月11日。提供資料に公式発表などの一次情報は含まれていない。]]></description>
+            <content:encoded><![CDATA[ITmediaのEE Times JapanがRapidusの情報発信を扱う論説を掲載した。掲載日は2026年12月11日。提供資料に公式発表などの一次情報は含まれていない。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/itmedia-rapidus-no-jouhouhasshin-wo-atsukau-ronsetsu-wo-keis-d63501/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>ITmedia、Rapidusの情報発信を扱う論説を掲載</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[JEITA、AI活用の次世代自動運転とキーデバイスをロードマップで整理 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/ee-times-japan-jidouunten-gijutsu-to-kiidebaisu-wo-atsukau-k-814448</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/ee-times-japan-jidouunten-gijutsu-to-kiidebaisu-wo-atsukau-k-814448</guid>
+            <pubDate>Fri, 11 Dec 2026 22:38:01 GMT</pubDate>
+            <description><![CDATA[JEITAの「2026年度版 実装技術ロードマップ」を基に、次世代自動運転を扱う章の概要が報じられた。第2章第3節「モビリティ」には、E2E自動運転の登場と自動運転向けキーデバイスが含まれる。報道は章立てと概要を紹介したもので、技術仕様や性能の記載は確認できない。]]></description>
+            <content:encoded><![CDATA[JEITAの「2026年度版 実装技術ロードマップ」を基に、次世代自動運転を扱う章の概要が報じられた。第2章第3節「モビリティ」には、E2E自動運転の登場と自動運転向けキーデバイスが含まれる。報道は章立てと概要を紹介したもので、技術仕様や性能の記載は確認できない。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/ee-times-japan-jidouunten-gijutsu-to-kiidebaisu-wo-atsukau-k-814448/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>JEITA、AI活用の次世代自動運転とキーデバイスをロードマップで整理</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[米商務省、グローバルファウンドリーズに半導体研究開発助成 最大3億ドルを最終確定 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/beishou-tsutomu-shou-guroobarufaundoriizu-ni-handoutaikenkyu-864e54</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/beishou-tsutomu-shou-guroobarufaundoriizu-ni-handoutaikenkyu-864e54</guid>
+            <pubDate>Fri, 11 Dec 2026 22:36:39 GMT</pubDate>
+            <description><![CDATA[米商務省傘下のNISTが、グローバルファウンドリーズへの研究開発助成を最大3億ドルで最終確定した。米国フォトニクス技術センターの設立と、シリコンフォトニクス、先端パッケージングの研究開発・量産化を支援する。対象にはニアパッケージド・オプティクス（NPO）とコパッケージド・オプティクス（CPO）向けの技術が含まれる。]]></description>
+            <content:encoded><![CDATA[米商務省傘下のNISTが、グローバルファウンドリーズへの研究開発助成を最大3億ドルで最終確定した。米国フォトニクス技術センターの設立と、シリコンフォトニクス、先端パッケージングの研究開発・量産化を支援する。対象にはニアパッケージド・オプティクス（NPO）とコパッケージド・オプティクス（CPO）向けの技術が含まれる。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/beishou-tsutomu-shou-guroobarufaundoriizu-ni-handoutaikenkyu-864e54/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>米商務省、グローバルファウンドリーズに半導体研究開発助成 最大3億ドルを最終確定</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[Bot Auto幹部へのインタビュー記事を掲載 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/bot-auto-shachou-heno-intabyuu-wo-keisai-19823b</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/bot-auto-shachou-heno-intabyuu-wo-keisai-19823b</guid>
+            <pubDate>Fri, 11 Dec 2026 21:13:04 GMT</pubDate>
+            <description><![CDATA[Robotics &amp;amp; Automation Newsが、Bot Autoのブレット・スマ氏へのインタビュー記事を掲載した。]]></description>
+            <content:encoded><![CDATA[Robotics &amp;amp; Automation Newsが、Bot Autoのブレット・スマ氏へのインタビュー記事を掲載した。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/bot-auto-shachou-heno-intabyuu-wo-keisai-19823b/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>Bot Auto幹部へのインタビュー記事を掲載</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[RoboDK、CAMソフトにロボット3Dプリントと多軸クラッディング機能を追加 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/robodk-cam-sofuto-ni-robotto-3d-purinto-to-tajiku-kuraddeing-671aaa</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/robodk-cam-sofuto-ni-robotto-3d-purinto-to-tajiku-kuraddeing-671aaa</guid>
+            <pubDate>Fri, 11 Dec 2026 21:12:00 GMT</pubDate>
+            <description><![CDATA[RoboDKがCAMソフトの更新で、ロボットによる3Dプリントと多軸クラッディングの機能を追加した。対応工程はレーザークラッディングなどのDEDプロセスと、FDM方式の積層造形。作業セル設計からツールパス計画、シミュレーション、ロボットプログラム生成までを同じ環境で扱う。]]></description>
+            <content:encoded><![CDATA[RoboDKがCAMソフトの更新で、ロボットによる3Dプリントと多軸クラッディングの機能を追加した。対応工程はレーザークラッディングなどのDEDプロセスと、FDM方式の積層造形。作業セル設計からツールパス計画、シミュレーション、ロボットプログラム生成までを同じ環境で扱う。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/robodk-cam-sofuto-ni-robotto-3d-purinto-to-tajiku-kuraddeing-671aaa/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>RoboDK、CAMソフトにロボット3Dプリントと多軸クラッディング機能を追加</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[HumanoidのCEOに関する予測記事を掲載 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/humanoid-ceo-no-2027-nen-yosoku-roboticsandautomationnews-co-5f1f69</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/humanoid-ceo-no-2027-nen-yosoku-roboticsandautomationnews-co-5f1f69</guid>
+            <pubDate>Fri, 11 Dec 2026 21:11:54 GMT</pubDate>
+            <description><![CDATA[「Robotics and Automation News」は、HumanoidのCEOによる2027年のヒューマノイドロボット業界の予測を扱う記事を掲載した。]]></description>
+            <content:encoded><![CDATA[「Robotics and Automation News」は、HumanoidのCEOによる2027年のヒューマノイドロボット業界の予測を扱う記事を掲載した。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/humanoid-ceo-no-2027-nen-yosoku-roboticsandautomationnews-co-5f1f69/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>HumanoidのCEOに関する予測記事を掲載</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[Adient、スウェーデン工場で移動ロボット32台を稼働 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/adient-suueeden-no-shiito-koujou-ni-safelog-sei-idou-robotto-8719e9</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/adient-suueeden-no-shiito-koujou-ni-safelog-sei-idou-robotto-8719e9</guid>
+            <pubDate>Fri, 11 Dec 2026 21:10:56 GMT</pubDate>
+            <description><![CDATA[ロボティクス・アンド・オートメーション・ニュースは、Adientがスウェーデンのトースランダ工場で移動ロボット32台を使った材料搬送を自動化したと報じた。]]></description>
+            <content:encoded><![CDATA[ロボティクス・アンド・オートメーション・ニュースは、Adientがスウェーデンのトースランダ工場で移動ロボット32台を使った材料搬送を自動化したと報じた。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/adient-suueeden-no-shiito-koujou-ni-safelog-sei-idou-robotto-8719e9/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>Adient、スウェーデン工場で移動ロボット32台を稼働</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[WingとWalmart、タンパでドローン配送を開始　3店舗から提供 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/wing-to-walmart-tanpa-de-doroon-haisou-wo-kaishi-3-tenpo-kar-a630c5</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/wing-to-walmart-tanpa-de-doroon-haisou-wo-kaishi-3-tenpo-kar-a630c5</guid>
+            <pubDate>Fri, 11 Dec 2026 21:09:06 GMT</pubDate>
+            <description><![CDATA[WingとWalmartは2026年12月9日、米フロリダ州タンパベイでドローン配送を始めた。提供対象はWalmartの3店舗周辺で、4店舗目は今後数週間以内に加わる予定だ。機体は1便あたり最大2.75ポンドを運び、注文から最短30分で届ける。]]></description>
+            <content:encoded><![CDATA[WingとWalmartは2026年12月9日、米フロリダ州タンパベイでドローン配送を始めた。提供対象はWalmartの3店舗周辺で、4店舗目は今後数週間以内に加わる予定だ。機体は1便あたり最大2.75ポンドを運び、注文から最短30分で届ける。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/wing-to-walmart-tanpa-de-doroon-haisou-wo-kaishi-3-tenpo-kar-a630c5/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>WingとWalmart、タンパでドローン配送を開始　3店舗から提供</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[Si-Ware、Physical AI向け素材認識基盤「Hyperception」を発表 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/si-ware-physical-ai-muke-sozai-ninshiki-kiban-hyperception-w-576bb9</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/si-ware-physical-ai-muke-sozai-ninshiki-kiban-hyperception-w-576bb9</guid>
+            <pubDate>Fri, 11 Dec 2026 21:08:52 GMT</pubDate>
+            <description><![CDATA[Si-Ware Systemsは、物質の化学組成を機械が認識する基盤「Hyperception」を発表した。小型の近赤外・中赤外センサーと用途別AIモデルを組み合わせ、素材の識別や組成変化の検知を目指す。CES 2027で初の公開デモを予定している。]]></description>
+            <content:encoded><![CDATA[Si-Ware Systemsは、物質の化学組成を機械が認識する基盤「Hyperception」を発表した。小型の近赤外・中赤外センサーと用途別AIモデルを組み合わせ、素材の識別や組成変化の検知を目指す。CES 2027で初の公開デモを予定している。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/si-ware-physical-ai-muke-sozai-ninshiki-kiban-hyperception-w-576bb9/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>Si-Ware、Physical AI向け素材認識基盤「Hyperception」を発表</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[Quantum Tencore Industries、ドイツで地上ロボットの生産を開始　初回注文は2,000システム | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/quantum-tencore-industries-doitsu-de-chijou-robotto-no-seisa-d04eaa</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/quantum-tencore-industries-doitsu-de-chijou-robotto-no-seisa-d04eaa</guid>
+            <pubDate>Fri, 11 Dec 2026 21:07:58 GMT</pubDate>
+            <description><![CDATA[Quantum Tencore Industriesがドイツで地上ロボットの生産を始めたと報じられた。初回注文は2,000システム。対象機はウクライナ設計のTerMITだ。ドイツの生産は、TENCOREがウクライナで行う既存生産を補うとされる。]]></description>
+            <content:encoded><![CDATA[Quantum Tencore Industriesがドイツで地上ロボットの生産を始めたと報じられた。初回注文は2,000システム。対象機はウクライナ設計のTerMITだ。ドイツの生産は、TENCOREがウクライナで行う既存生産を補うとされる。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/quantum-tencore-industries-doitsu-de-chijou-robotto-no-seisa-d04eaa/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>Quantum Tencore Industries、ドイツで地上ロボットの生産を開始　初回注文は2,000システム</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+        <item>
+            <title><![CDATA[The Robot Report、白内障手術を扱うロボット関連記事を掲載 | 日本フィジカルAI新聞]]></title>
+            <link>https://physicalainews.jp/news/the-robot-report-hakunaishou-shujutsu-wo-atsukau-robotto-kan-098e9a</link>
+            <guid isPermaLink="false">https://physicalainews.jp/news/the-robot-report-hakunaishou-shujutsu-wo-atsukau-robotto-kan-098e9a</guid>
+            <pubDate>Fri, 11 Dec 2026 21:07:53 GMT</pubDate>
+            <description><![CDATA[The Robot Reportが白内障手術とロボットを扱う記事を掲載した。本稿では記事中の発言や論旨を再掲しない。本紙の過去報道と照らし、医療ロボット報道の位置づけを考える。]]></description>
+            <content:encoded><![CDATA[The Robot Reportが白内障手術とロボットを扱う記事を掲載した。本稿では記事中の発言や論旨を再掲しない。本紙の過去報道と照らし、医療ロボット報道の位置づけを考える。]]></content:encoded>
+            <enclosure length="0" type="image/png" height="630" url="https://physicalainews.jp/news/the-robot-report-hakunaishou-shujutsu-wo-atsukau-robotto-kan-098e9a/opengraph-image?239fa34c8367487c" width="1200" alt="記事"/>
+            <_custom>
+                <hatenaCount>0</hatenaCount>
+                <originalTitle>The Robot Report、白内障手術を扱うロボット関連記事を掲載</originalTitle>
+                <blogTitle>日本フィジカルAI新聞</blogTitle>
+                <blogLink>https://physicalainews.jp</blogLink>
+                <blogLinkMd5Hash>9c74dcbdf9440dceaff87c8bcc7abb97</blogLinkMd5Hash>
+                <favicon/>
+            </_custom>
+        </item>
+    </channel>
+</rss>
