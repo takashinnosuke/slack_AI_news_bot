@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://takashinnosuke.github.io/slack_AI_news_bot/</id>
+    <title>AI・ロボティクス技術ニュース RSS</title>
+    <updated>2026-12-19T17:28:16.292Z</updated>
+    <generator>takashinnosuke/slack_AI_news_bot</generator>
+    <link rel="alternate" href="https://takashinnosuke.github.io/slack_AI_news_bot/"/>
+    <link rel="self" href="https://takashinnosuke.github.io/slack_AI_news_bot/feeds/atom.xml"/>
+    <subtitle>AI・ロボティクスに関連するテック情報やニュースをまとめたRSSフィード</subtitle>
+    <logo>https://takashinnosuke.github.io/slack_AI_news_bot/images/icon.png</logo>
+    <icon>https://takashinnosuke.github.io/slack_AI_news_bot/images/favicon.ico</icon>
+    <rights>takashinnosuke/slack_AI_news_bot</rights>
+    <entry>
+        <title type="html"><![CDATA[Foundation、Phantom MKIIの秋の引き渡し目標を達成できず | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/foundation-phantom-mkii-no-aki-no-hikiwatashi-mokuhyou-wo-ta-48617f</id>
+        <link href="https://physicalainews.jp/news/foundation-phantom-mkii-no-aki-no-hikiwatashi-mokuhyou-wo-ta-48617f"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/foundation-phantom-mkii-no-aki-no-hikiwatashi-mokuhyou-wo-ta-48617f/opengraph-image?239fa34c8367487c" type="image//news/foundation-phantom-mkii-no-aki-no-hikiwatashi-mokuhyou-wo-ta-48617f/opengraph-image"/>
+        <updated>2026-12-19T14:44:32.000Z</updated>
+        <summary type="html"><![CDATA[FoundationがPhantom MKIIの秋の引き渡し目標を達成できなかったとhumanoid.guideが報じた。Business Insiderが取材した元従業員2人によると、製造済みは2台だった。試作機の存在と産業用途への実装・生産規模は、分けて評価する必要がある。]]></summary>
+        <content type="html"><![CDATA[FoundationがPhantom MKIIの秋の引き渡し目標を達成できなかったとhumanoid.guideが報じた。Business Insiderが取材した元従業員2人によると、製造済みは2台だった。試作機の存在と産業用途への実装・生産規模は、分けて評価する必要がある。]]></content>
+        <published>2026-12-19T14:44:32.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Perceptyne、4輪移動台車を備えた産業用ヒューマノイド「PR-OMNI」を紹介 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/perceptyne-4-wa-idou-daisha-wo-sonae-ta-sangyouyou-hyuumanoi-dcb8de</id>
+        <link href="https://physicalainews.jp/news/perceptyne-4-wa-idou-daisha-wo-sonae-ta-sangyouyou-hyuumanoi-dcb8de"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/perceptyne-4-wa-idou-daisha-wo-sonae-ta-sangyouyou-hyuumanoi-dcb8de/opengraph-image?239fa34c8367487c" type="image//news/perceptyne-4-wa-idou-daisha-wo-sonae-ta-sangyouyou-hyuumanoi-dcb8de/opengraph-image"/>
+        <updated>2026-12-19T14:43:13.000Z</updated>
+        <summary type="html"><![CDATA[Perceptyneの「PR-OMNI」は、両腕と4輪台車を備える産業用ヒューマノイドだ。身長157cm、重量120kgで、各腕の可搬重量は最大5kg。カメラや関節トルクセンサー、VRによる作業教示機能を搭載すると報じられた。]]></summary>
+        <content type="html"><![CDATA[Perceptyneの「PR-OMNI」は、両腕と4輪台車を備える産業用ヒューマノイドだ。身長157cm、重量120kgで、各腕の可搬重量は最大5kg。カメラや関節トルクセンサー、VRによる作業教示機能を搭載すると報じられた。]]></content>
+        <published>2026-12-19T14:43:13.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ティアフォー、鈴与などと港湾・内陸拠点間の自動輸送基盤構築を開始 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/teiafoo-suzu-yo-nadoto-kouwan-nairiku-kyotenkan-no-jidou-yus-9ec611</id>
+        <link href="https://physicalainews.jp/news/teiafoo-suzu-yo-nadoto-kouwan-nairiku-kyotenkan-no-jidou-yus-9ec611"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/teiafoo-suzu-yo-nadoto-kouwan-nairiku-kyotenkan-no-jidou-yus-9ec611/opengraph-image?239fa34c8367487c" type="image//news/teiafoo-suzu-yo-nadoto-kouwan-nairiku-kyotenkan-no-jidou-yus-9ec611/opengraph-image"/>
+        <updated>2026-12-19T14:40:13.000Z</updated>
+        <summary type="html"><![CDATA[tier4.co.jpは2026年12月9日、「ティアフォー、鈴与などと港湾・内陸拠点間の自動輸送基盤構築を開始」と報じた。]]></summary>
+        <content type="html"><![CDATA[tier4.co.jpは2026年12月9日、「ティアフォー、鈴与などと港湾・内陸拠点間の自動輸送基盤構築を開始」と報じた。]]></content>
+        <published>2026-12-19T14:40:13.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[スイッチサイエンス、MyActuatorの統合型アクチュエータ「RMD-X V4.1」5モデルを販売 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/suitchisaiensu-myactuator-no-tougougata-akuchueeta-rmd-x-v4-04ba54</id>
+        <link href="https://physicalainews.jp/news/suitchisaiensu-myactuator-no-tougougata-akuchueeta-rmd-x-v4-04ba54"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/suitchisaiensu-myactuator-no-tougougata-akuchueeta-rmd-x-v4-04ba54/opengraph-image?239fa34c8367487c" type="image//news/suitchisaiensu-myactuator-no-tougougata-akuchueeta-rmd-x-v4-04ba54/opengraph-image"/>
+        <updated>2026-12-19T14:38:52.000Z</updated>
+        <summary type="html"><![CDATA[iza.ne.jpは2026年12月3日、「スイッチサイエンス、MyActuatorの統合型アクチュエータ「RMD-X V4.1」5モデルを販売」と報じた。]]></summary>
+        <content type="html"><![CDATA[iza.ne.jpは2026年12月3日、「スイッチサイエンス、MyActuatorの統合型アクチュエータ「RMD-X V4.1」5モデルを販売」と報じた。]]></content>
+        <published>2026-12-19T14:38:52.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[富士ソフトとシュマルツ、フィジカルAI分野で協業 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/fuji-sofuto-to-shumarutsu-fijikaru-ai-bunya-de-kyougyou-ec96f3</id>
+        <link href="https://physicalainews.jp/news/fuji-sofuto-to-shumarutsu-fijikaru-ai-bunya-de-kyougyou-ec96f3"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/fuji-sofuto-to-shumarutsu-fijikaru-ai-bunya-de-kyougyou-ec96f3/opengraph-image?239fa34c8367487c" type="image//news/fuji-sofuto-to-shumarutsu-fijikaru-ai-bunya-de-kyougyou-ec96f3/opengraph-image"/>
+        <updated>2026-12-19T14:37:29.000Z</updated>
+        <summary type="html"><![CDATA[iza.ne.jpは2026年12月8日、「富士ソフトとシュマルツ、フィジカルAI分野で協業」と報じた。]]></summary>
+        <content type="html"><![CDATA[iza.ne.jpは2026年12月8日、「富士ソフトとシュマルツ、フィジカルAI分野で協業」と報じた。]]></content>
+        <published>2026-12-19T14:37:29.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bloomberg、Amazonのヒューマノイド「Sprout」を紹介 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/bloomberg-amazon-no-hitogata-robotto-sprout-no-kiji-wo-keisa-fe440e</id>
+        <link href="https://physicalainews.jp/news/bloomberg-amazon-no-hitogata-robotto-sprout-no-kiji-wo-keisa-fe440e"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/bloomberg-amazon-no-hitogata-robotto-sprout-no-kiji-wo-keisa-fe440e/opengraph-image?239fa34c8367487c" type="image//news/bloomberg-amazon-no-hitogata-robotto-sprout-no-kiji-wo-keisa-fe440e/opengraph-image"/>
+        <updated>2026-12-19T11:18:44.000Z</updated>
+        <summary type="html"><![CDATA[Bloombergは2026年12月18日、Amazonのヒューマノイドロボット「Sprout」を扱う記事を掲載した。記事の見出しはSproutを「不器用だが愛らしい」と表現している。別の二次報道はBloombergが扱ったデモでの転倒とモーター温度警告を伝えたが、性能や運用規模は確認できない。]]></summary>
+        <content type="html"><![CDATA[Bloombergは2026年12月18日、Amazonのヒューマノイドロボット「Sprout」を扱う記事を掲載した。記事の見出しはSproutを「不器用だが愛らしい」と表現している。別の二次報道はBloombergが扱ったデモでの転倒とモーター温度警告を伝えたが、性能や運用規模は確認できない。]]></content>
+        <published>2026-12-19T11:18:44.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Seeed Studio、SO-101とreBot B601向けロボットアーム用カメラマウントを掲載 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/seeed-studio-so-101-to-rebot-b601-muke-robottoaamu-you-kamer-152177</id>
+        <link href="https://physicalainews.jp/news/seeed-studio-so-101-to-rebot-b601-muke-robottoaamu-you-kamer-152177"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/seeed-studio-so-101-to-rebot-b601-muke-robottoaamu-you-kamer-152177/opengraph-image?239fa34c8367487c" type="image//news/seeed-studio-so-101-to-rebot-b601-muke-robottoaamu-you-kamer-152177/opengraph-image"/>
+        <updated>2026-12-19T11:17:33.000Z</updated>
+        <summary type="html"><![CDATA[Seeed StudioがSO-101とreBot B601向けのカメラマウントを掲載した。3段階の高さ調整と、USB・深度カメラへの対応をうたう。データ収集からモデル調整、Jetsonへの展開までを含む学習用構成も紹介している。]]></summary>
+        <content type="html"><![CDATA[Seeed StudioがSO-101とreBot B601向けのカメラマウントを掲載した。3段階の高さ調整と、USB・深度カメラへの対応をうたう。データ収集からモデル調整、Jetsonへの展開までを含む学習用構成も紹介している。]]></content>
+        <published>2026-12-19T11:17:33.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[クモの巣型の触覚皮膚、切断後の識別率を報道 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/robotto-muke-denshi-hifu-no-kenkyuu-wo-leaderobot-com-ga-hou-7b05ff</id>
+        <link href="https://physicalainews.jp/news/robotto-muke-denshi-hifu-no-kenkyuu-wo-leaderobot-com-ga-hou-7b05ff"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/robotto-muke-denshi-hifu-no-kenkyuu-wo-leaderobot-com-ga-hou-7b05ff/opengraph-image?239fa34c8367487c" type="image//news/robotto-muke-denshi-hifu-no-kenkyuu-wo-leaderobot-com-ga-hou-7b05ff/opengraph-image"/>
+        <updated>2026-12-19T10:38:07.000Z</updated>
+        <summary type="html"><![CDATA[leaderobot.comは、クモの巣を模したロボット用触覚皮膚の形状識別実験について報じた。]]></summary>
+        <content type="html"><![CDATA[leaderobot.comは、クモの巣を模したロボット用触覚皮膚の形状識別実験について報じた。]]></content>
+        <published>2026-12-19T10:38:07.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[leaderobot.com、赛力斯のロボットブランド「AIROB」と四足ロボット「Brio」を報道 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/leaderobot-com-shi-wo-atsukau-ronsetsu-kiji-wo-keisai-5a2a49</id>
+        <link href="https://physicalainews.jp/news/leaderobot-com-shi-wo-atsukau-ronsetsu-kiji-wo-keisai-5a2a49"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/leaderobot-com-shi-wo-atsukau-ronsetsu-kiji-wo-keisai-5a2a49/opengraph-image?239fa34c8367487c" type="image//news/leaderobot-com-shi-wo-atsukau-ronsetsu-kiji-wo-keisai-5a2a49/opengraph-image"/>
+        <updated>2026-12-19T10:07:16.000Z</updated>
+        <summary type="html"><![CDATA[leaderobot.comは12月19日、赛力斯の独立ロボットブランド「AIROB」を扱う記事を掲載した。記事によると、消費者向け四足ロボット「Brio」は12月17日に公開された。デモでは自発的な挨拶や会話、撮影が示されたと報じている。]]></summary>
+        <content type="html"><![CDATA[leaderobot.comは12月19日、赛力斯の独立ロボットブランド「AIROB」を扱う記事を掲載した。記事によると、消費者向け四足ロボット「Brio」は12月17日に公開された。デモでは自発的な挨拶や会話、撮影が示されたと報じている。]]></content>
+        <published>2026-12-19T10:07:16.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[leaderobot.com、ATEC香港科技精英赛の山地チャレンジを報道 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/leaderobot-com-atec-honkon-kagi-seiei-sanchi-charenji-wo-hou-09dd20</id>
+        <link href="https://physicalainews.jp/news/leaderobot-com-atec-honkon-kagi-seiei-sanchi-charenji-wo-hou-09dd20"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/leaderobot-com-atec-honkon-kagi-seiei-sanchi-charenji-wo-hou-09dd20/opengraph-image?239fa34c8367487c" type="image//news/leaderobot-com-atec-honkon-kagi-seiei-sanchi-charenji-wo-hou-09dd20/opengraph-image"/>
+        <updated>2026-12-19T10:07:06.000Z</updated>
+        <summary type="html"><![CDATA[leaderobot.comが、ATEC香港科技精英赛の山地チャレンジを報じた。記事は伽利略機器人を使ったチームに関する内容を扱っている。競技会の報道と、製品の導入・運用実績は区別して読む必要がある。]]></summary>
+        <content type="html"><![CDATA[leaderobot.comが、ATEC香港科技精英赛の山地チャレンジを報じた。記事は伽利略機器人を使ったチームに関する内容を扱っている。競技会の報道と、製品の導入・運用実績は区別して読む必要がある。]]></content>
+        <published>2026-12-19T10:07:06.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[shattered.io、Tesla Optimusを扱う記事を掲載 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/shattered-io-tesla-optimus-wo-atsukau-kiji-wo-keisai-d0ea24</id>
+        <link href="https://physicalainews.jp/news/shattered-io-tesla-optimus-wo-atsukau-kiji-wo-keisai-d0ea24"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/shattered-io-tesla-optimus-wo-atsukau-kiji-wo-keisai-d0ea24/opengraph-image?239fa34c8367487c" type="image//news/shattered-io-tesla-optimus-wo-atsukau-kiji-wo-keisai-d0ea24/opengraph-image"/>
+        <updated>2026-12-19T08:26:03.000Z</updated>
+        <summary type="html"><![CDATA[shattered.ioがTeslaの人型ロボット「Optimus」を扱う記事を掲載した。提供されたソースは二次報道で、一次資料は含まれていない。既存の関連記事も、計画や乗車記事と実際の稼働確認を分けて読む必要がある。]]></summary>
+        <content type="html"><![CDATA[shattered.ioがTeslaの人型ロボット「Optimus」を扱う記事を掲載した。提供されたソースは二次報道で、一次資料は含まれていない。既存の関連記事も、計画や乗車記事と実際の稼働確認を分けて読む必要がある。]]></content>
+        <published>2026-12-19T08:26:03.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[X-Humanoid、産業向け車輪型ヒューマノイド第3世代を公開と報道 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/x-humanoid-sangyou-muke-sharin-kata-hyuumanoido-dai-3-sedai-342d86</id>
+        <link href="https://physicalainews.jp/news/x-humanoid-sangyou-muke-sharin-kata-hyuumanoido-dai-3-sedai-342d86"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/x-humanoid-sangyou-muke-sharin-kata-hyuumanoido-dai-3-sedai-342d86/opengraph-image?239fa34c8367487c" type="image//news/x-humanoid-sangyou-muke-sharin-kata-hyuumanoido-dai-3-sedai-342d86/opengraph-image"/>
+        <updated>2026-12-19T08:25:16.000Z</updated>
+        <summary type="html"><![CDATA[X-Humanoidが車輪型ヒューマノイドの第3世代を公開したと報じられた。北京人形ロボットイノベーションセンターは量産向けプラットフォームと位置付けたという。一次資料は提示されておらず、台数や性能、実運用状況は確認できない。]]></summary>
+        <content type="html"><![CDATA[X-Humanoidが車輪型ヒューマノイドの第3世代を公開したと報じられた。北京人形ロボットイノベーションセンターは量産向けプラットフォームと位置付けたという。一次資料は提示されておらず、台数や性能、実運用状況は確認できない。]]></content>
+        <published>2026-12-19T08:25:16.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Fourier Intelligenceの小型ヒューマノイド「N1」、仕様と動作をhumanoid.guideが紹介 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/humanoid-guide-fourier-n1-wo-shoukai-bd97c4</id>
+        <link href="https://physicalainews.jp/news/humanoid-guide-fourier-n1-wo-shoukai-bd97c4"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/humanoid-guide-fourier-n1-wo-shoukai-bd97c4/opengraph-image?239fa34c8367487c" type="image//news/humanoid-guide-fourier-n1-wo-shoukai-bd97c4/opengraph-image"/>
+        <updated>2026-12-19T08:23:44.000Z</updated>
+        <summary type="html"><![CDATA[humanoid.guideは2026年12月19日、Fourier Intelligenceのヒューマノイド「N1」を紹介した。身長約130センチ、重量38キログラムで、全身に23自由度を備えるとしている。同媒体の評価はナビゲーション4/5、操作1/5。公式発表による確認情報ではない。]]></summary>
+        <content type="html"><![CDATA[humanoid.guideは2026年12月19日、Fourier Intelligenceのヒューマノイド「N1」を紹介した。身長約130センチ、重量38キログラムで、全身に23自由度を備えるとしている。同媒体の評価はナビゲーション4/5、操作1/5。公式発表による確認情報ではない。]]></content>
+        <published>2026-12-19T08:23:44.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[WIRED.jp、注目の5トピックを紹介 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/wired-jp-chiimurabo-hamarikyuu-ya-runoo-no-shingata-ev-nado-f54bc5</id>
+        <link href="https://physicalainews.jp/news/wired-jp-chiimurabo-hamarikyuu-ya-runoo-no-shingata-ev-nado-f54bc5"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/wired-jp-chiimurabo-hamarikyuu-ya-runoo-no-shingata-ev-nado-f54bc5/opengraph-image?239fa34c8367487c" type="image//news/wired-jp-chiimurabo-hamarikyuu-ya-runoo-no-shingata-ev-nado-f54bc5/opengraph-image"/>
+        <updated>2026-12-19T08:22:41.000Z</updated>
+        <summary type="html"><![CDATA[WIRED.jpが、編集部注目の5つのトピックを紹介する記事を掲載した。]]></summary>
+        <content type="html"><![CDATA[WIRED.jpが、編集部注目の5つのトピックを紹介する記事を掲載した。]]></content>
+        <published>2026-12-19T08:22:41.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Melt Interface Technologies、Knoxlabsと米国で「ContactGlove3 Pro」の販売代理店契約 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/melt-interface-technologies-knoxlabs-to-beikoku-de-contactgl-b234f3</id>
+        <link href="https://physicalainews.jp/news/melt-interface-technologies-knoxlabs-to-beikoku-de-contactgl-b234f3"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/melt-interface-technologies-knoxlabs-to-beikoku-de-contactgl-b234f3/opengraph-image?239fa34c8367487c" type="image//news/melt-interface-technologies-knoxlabs-to-beikoku-de-contactgl-b234f3/opengraph-image"/>
+        <updated>2026-12-19T08:21:43.000Z</updated>
+        <summary type="html"><![CDATA[prtimes.jpは2026年12月2日、「Melt Interface Technologies、Knoxlabsと米国で「ContactGlove3 Pro」の販売代理店契約」と報じた。]]></summary>
+        <content type="html"><![CDATA[prtimes.jpは2026年12月2日、「Melt Interface Technologies、Knoxlabsと米国で「ContactGlove3 Pro」の販売代理店契約」と報じた。]]></content>
+        <published>2026-12-19T08:21:43.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Melt Interface Technologies、みずほ銀行と極度額6億円の特別当座貸越契約 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/melt-interface-technologies-mizuho-ginkou-to-kyokudo-hitai-6-7a50c7</id>
+        <link href="https://physicalainews.jp/news/melt-interface-technologies-mizuho-ginkou-to-kyokudo-hitai-6-7a50c7"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/melt-interface-technologies-mizuho-ginkou-to-kyokudo-hitai-6-7a50c7/opengraph-image?239fa34c8367487c" type="image//news/melt-interface-technologies-mizuho-ginkou-to-kyokudo-hitai-6-7a50c7/opengraph-image"/>
+        <updated>2026-12-19T08:20:19.000Z</updated>
+        <summary type="html"><![CDATA[prtimes.jpは2026年12月4日、「Melt Interface Technologies、みずほ銀行と極度額6億円の特別当座貸越契約」と報じた。]]></summary>
+        <content type="html"><![CDATA[prtimes.jpは2026年12月4日、「Melt Interface Technologies、みずほ銀行と極度額6億円の特別当座貸越契約」と報じた。]]></content>
+        <published>2026-12-19T08:20:19.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[APTO、CES 2027の東京パビリオンに出展　ロボットデータ事業を紹介 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/apto-ces-2027-no-toukyou-pabirion-ni-shutten-robottodeeta-ji-b82e01</id>
+        <link href="https://physicalainews.jp/news/apto-ces-2027-no-toukyou-pabirion-ni-shutten-robottodeeta-ji-b82e01"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/apto-ces-2027-no-toukyou-pabirion-ni-shutten-robottodeeta-ji-b82e01/opengraph-image?239fa34c8367487c" type="image//news/apto-ces-2027-no-toukyou-pabirion-ni-shutten-robottodeeta-ji-b82e01/opengraph-image"/>
+        <updated>2026-12-19T08:19:01.000Z</updated>
+        <summary type="html"><![CDATA[prtimes.jpは2026年12月2日、「APTO、CES 2027の東京パビリオンに出展 ロボットデータ事業を紹介」と報じた。]]></summary>
+        <content type="html"><![CDATA[prtimes.jpは2026年12月2日、「APTO、CES 2027の東京パビリオンに出展 ロボットデータ事業を紹介」と報じた。]]></content>
+        <published>2026-12-19T08:19:01.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Forcesteed Robotics、ロボット開発環境「Forcesteed-LEIVOR」製品版を提供開始 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/forcesteed-robotics-robotto-kaihatsukankyou-forcesteed-leivo-cfb962</id>
+        <link href="https://physicalainews.jp/news/forcesteed-robotics-robotto-kaihatsukankyou-forcesteed-leivo-cfb962"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/forcesteed-robotics-robotto-kaihatsukankyou-forcesteed-leivo-cfb962/opengraph-image?239fa34c8367487c" type="image//news/forcesteed-robotics-robotto-kaihatsukankyou-forcesteed-leivo-cfb962/opengraph-image"/>
+        <updated>2026-12-19T08:17:21.000Z</updated>
+        <summary type="html"><![CDATA[forcesteed.comは2026年11月30日、「Forcesteed Robotics、ロボット開発環境「Forcesteed-LEIVOR」製品版を提供開始」と報じた。]]></summary>
+        <content type="html"><![CDATA[forcesteed.comは2026年11月30日、「Forcesteed Robotics、ロボット開発環境「Forcesteed-LEIVOR」製品版を提供開始」と報じた。]]></content>
+        <published>2026-12-19T08:17:21.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[36Kr、ロボットの動作制御部品コストとアナログチップを扱う記事を掲載 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/36kr-robotto-no-dousa-seigyobu-hin-kosuto-to-anaroguchippu-w-fd2b53</id>
+        <link href="https://physicalainews.jp/news/36kr-robotto-no-dousa-seigyobu-hin-kosuto-to-anaroguchippu-w-fd2b53"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/36kr-robotto-no-dousa-seigyobu-hin-kosuto-to-anaroguchippu-w-fd2b53/opengraph-image?239fa34c8367487c" type="image//news/36kr-robotto-no-dousa-seigyobu-hin-kosuto-to-anaroguchippu-w-fd2b53/opengraph-image"/>
+        <updated>2026-12-19T06:36:47.000Z</updated>
+        <summary type="html"><![CDATA[36Krがロボットの動作制御部品コストとアナログチップを扱う記事を掲載した。提供された抜粋だけでは、記事の技術的根拠や対象範囲は評価できない。ロボットの導入計画と部品コストの実証は、別の事実として確認する必要がある。]]></summary>
+        <content type="html"><![CDATA[36Krがロボットの動作制御部品コストとアナログチップを扱う記事を掲載した。提供された抜粋だけでは、記事の技術的根拠や対象範囲は評価できない。ロボットの導入計画と部品コストの実証は、別の事実として確認する必要がある。]]></content>
+        <published>2026-12-19T06:36:47.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenAI、Etchedとの取り組みに関する記事を公式サイトに掲載 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/openai-etched-tono-torikumi-ni-kansu-ru-kiji-wo-koushiki-sai-30bc46</id>
+        <link href="https://physicalainews.jp/news/openai-etched-tono-torikumi-ni-kansu-ru-kiji-wo-koushiki-sai-30bc46"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/openai-etched-tono-torikumi-ni-kansu-ru-kiji-wo-koushiki-sai-30bc46/opengraph-image?239fa34c8367487c" type="image//news/openai-etched-tono-torikumi-ni-kansu-ru-kiji-wo-koushiki-sai-30bc46/opengraph-image"/>
+        <updated>2026-12-19T06:31:34.000Z</updated>
+        <summary type="html"><![CDATA[OpenAI公式サイトが、Etchedとの取り組みを扱う記事を掲載した。提供資料では掲載日を確認できない。技術上の詳細は原典を参照されたい。]]></summary>
+        <content type="html"><![CDATA[OpenAI公式サイトが、Etchedとの取り組みを扱う記事を掲載した。提供資料では掲載日を確認できない。技術上の詳細は原典を参照されたい。]]></content>
+        <published>2026-12-19T06:31:34.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[アスメック、産業用3Dカメラ「GM463-U2」の販売を開始 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/sankeishinbun-gm463-u2-no-kiji-wo-keisai-31c890</id>
+        <link href="https://physicalainews.jp/news/sankeishinbun-gm463-u2-no-kiji-wo-keisai-31c890"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/sankeishinbun-gm463-u2-no-kiji-wo-keisai-31c890/opengraph-image?239fa34c8367487c" type="image//news/sankeishinbun-gm463-u2-no-kiji-wo-keisai-31c890/opengraph-image"/>
+        <updated>2026-12-19T05:09:17.000Z</updated>
+        <summary type="html"><![CDATA[アスメックがPercipio Technologyの産業用3Dカメラ「GM463-U2」を販売。視野は85°×64°で、USB 2.0 Type-C接続に対応する。産経新聞の掲載抜粋では、販売開始は2026年11月1日としている。]]></summary>
+        <content type="html"><![CDATA[アスメックがPercipio Technologyの産業用3Dカメラ「GM463-U2」を販売。視野は85°×64°で、USB 2.0 Type-C接続に対応する。産経新聞の掲載抜粋では、販売開始は2026年11月1日としている。]]></content>
+        <published>2026-12-19T05:09:17.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SHIN-JIGEN、ROBONEXT 2026で現場学習型エッジAIを展示へ | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/shin-jigen-robonext-2026-de-genba-gakushuu-kata-ejji-ai-wo-t-09f23f</id>
+        <link href="https://physicalainews.jp/news/shin-jigen-robonext-2026-de-genba-gakushuu-kata-ejji-ai-wo-t-09f23f"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/shin-jigen-robonext-2026-de-genba-gakushuu-kata-ejji-ai-wo-t-09f23f/opengraph-image?239fa34c8367487c" type="image//news/shin-jigen-robonext-2026-de-genba-gakushuu-kata-ejji-ai-wo-t-09f23f/opengraph-image"/>
+        <updated>2026-12-19T05:08:53.000Z</updated>
+        <summary type="html"><![CDATA[SHIN-JIGENは、ROBONEXT 2026で現場学習型エッジAIのデモを披露する。展示会は2026年12月2〜4日にインテックス大阪で開催される。最終日には連携企画のシンポジウムに同社CEOが登壇する予定だ。]]></summary>
+        <content type="html"><![CDATA[SHIN-JIGENは、ROBONEXT 2026で現場学習型エッジAIのデモを披露する。展示会は2026年12月2〜4日にインテックス大阪で開催される。最終日には連携企画のシンポジウムに同社CEOが登壇する予定だ。]]></content>
+        <published>2026-12-19T05:08:53.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Forcesteed、2社と連携検討 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/forcesteed-robotics-makunika-zui-taka-to-fijikaru-ai-no-jinz-69d898</id>
+        <link href="https://physicalainews.jp/news/forcesteed-robotics-makunika-zui-taka-to-fijikaru-ai-no-jinz-69d898"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/forcesteed-robotics-makunika-zui-taka-to-fijikaru-ai-no-jinz-69d898/opengraph-image?239fa34c8367487c" type="image//news/forcesteed-robotics-makunika-zui-taka-to-fijikaru-ai-no-jinz-69d898/opengraph-image"/>
+        <updated>2026-12-19T05:08:20.000Z</updated>
+        <summary type="html"><![CDATA[Forcesteed Roboticsはマクニカ、瑞鷹と、フィジカルAIの人材育成や現場導入に向けた連携を検討すると発表した。]]></summary>
+        <content type="html"><![CDATA[Forcesteed Roboticsはマクニカ、瑞鷹と、フィジカルAIの人材育成や現場導入に向けた連携を検討すると発表した。]]></content>
+        <published>2026-12-19T05:08:20.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[イマクリエイト、AIRoAに育成会員として入会と産経報道 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/imakurieito-airoa-ni-ikusei-kaiin-toshite-nyuukai-to-sankei-bf74bf</id>
+        <link href="https://physicalainews.jp/news/imakurieito-airoa-ni-ikusei-kaiin-toshite-nyuukai-to-sankei-bf74bf"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/imakurieito-airoa-ni-ikusei-kaiin-toshite-nyuukai-to-sankei-bf74bf/opengraph-image?239fa34c8367487c" type="image//news/imakurieito-airoa-ni-ikusei-kaiin-toshite-nyuukai-to-sankei-bf74bf/opengraph-image"/>
+        <updated>2026-12-19T05:07:54.000Z</updated>
+        <summary type="html"><![CDATA[産経新聞は、イマクリエイトがAIRoAに育成会員として入会したと報じた。入会の報道と、ロボットの開発・運用実績は分けて捉える必要がある。協会内での活動内容や共同開発の有無は、提示された情報からは確認できない。]]></summary>
+        <content type="html"><![CDATA[産経新聞は、イマクリエイトがAIRoAに育成会員として入会したと報じた。入会の報道と、ロボットの開発・運用実績は分けて捉える必要がある。協会内での活動内容や共同開発の有無は、提示された情報からは確認できない。]]></content>
+        <published>2026-12-19T05:07:54.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ミニトマト収穫ロボットの実証開始 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/hibikinada-saien-to-tokuiten-minitomato-shuukaku-robotto-no-22fb9b</id>
+        <link href="https://physicalainews.jp/news/hibikinada-saien-to-tokuiten-minitomato-shuukaku-robotto-no-22fb9b"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/hibikinada-saien-to-tokuiten-minitomato-shuukaku-robotto-no-22fb9b/opengraph-image?239fa34c8367487c" type="image//news/hibikinada-saien-to-tokuiten-minitomato-shuukaku-robotto-no-22fb9b/opengraph-image"/>
+        <updated>2026-12-19T05:07:06.000Z</updated>
+        <summary type="html"><![CDATA[産経新聞は、ミニトマト収穫ロボットの実証実験が始まったと報じた。]]></summary>
+        <content type="html"><![CDATA[産経新聞は、ミニトマト収穫ロボットの実証実験が始まったと報じた。]]></content>
+        <published>2026-12-19T05:07:06.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ノエトラ、日本語性能を重視した言語モデル2種を公開 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/noetora-nihongo-seinou-wo-juushi-shita-gengo-moderu-2-tane-w-6f63d0</id>
+        <link href="https://physicalainews.jp/news/noetora-nihongo-seinou-wo-juushi-shita-gengo-moderu-2-tane-w-6f63d0"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/noetora-nihongo-seinou-wo-juushi-shita-gengo-moderu-2-tane-w-6f63d0/opengraph-image?239fa34c8367487c" type="image//news/noetora-nihongo-seinou-wo-juushi-shita-gengo-moderu-2-tane-w-6f63d0/opengraph-image"/>
+        <updated>2026-12-19T04:48:32.000Z</updated>
+        <summary type="html"><![CDATA[ノエトラが2026年12月18日、言語モデル2種を公開した。設立には国内企業40社あまりが参加した。公表されたのは言語モデルであり、ロボットでの稼働実績とは区別して見る必要がある。]]></summary>
+        <content type="html"><![CDATA[ノエトラが2026年12月18日、言語モデル2種を公開した。設立には国内企業40社あまりが参加した。公表されたのは言語モデルであり、ロボットでの稼働実績とは区別して見る必要がある。]]></content>
+        <published>2026-12-19T04:48:32.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[坤维科技のCラウンド融資完了をleaderobot.comが報道 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/kon-waza-no-c-raundo-yuushi-kanryou-wo-leaderobot-com-ga-hou-037aba</id>
+        <link href="https://physicalainews.jp/news/kon-waza-no-c-raundo-yuushi-kanryou-wo-leaderobot-com-ga-hou-037aba"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/kon-waza-no-c-raundo-yuushi-kanryou-wo-leaderobot-com-ga-hou-037aba/opengraph-image?239fa34c8367487c" type="image//news/kon-waza-no-c-raundo-yuushi-kanryou-wo-leaderobot-com-ga-hou-037aba/opengraph-image"/>
+        <updated>2026-12-19T02:37:43.000Z</updated>
+        <summary type="html"><![CDATA[坤维科技のCラウンド融資完了をleaderobot.comが報じた。提供資料に公式発表やIRなどの一次情報は含まれていない。報道内容と、融資の条件や実行状況の確認は分けて扱う必要がある。]]></summary>
+        <content type="html"><![CDATA[坤维科技のCラウンド融資完了をleaderobot.comが報じた。提供資料に公式発表やIRなどの一次情報は含まれていない。報道内容と、融資の条件や実行状況の確認は分けて扱う必要がある。]]></content>
+        <published>2026-12-19T02:37:43.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Azoop、2026年物流業界の3大ニュースを選定　取適法・自動運転・M&amp;amp;A | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/azoop-2026-nen-butsuryuu-gyoukai-no-3-dai-nyuusu-wo-sentei-s-bd3230</id>
+        <link href="https://physicalainews.jp/news/azoop-2026-nen-butsuryuu-gyoukai-no-3-dai-nyuusu-wo-sentei-s-bd3230"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/azoop-2026-nen-butsuryuu-gyoukai-no-3-dai-nyuusu-wo-sentei-s-bd3230/opengraph-image?239fa34c8367487c" type="image//news/azoop-2026-nen-butsuryuu-gyoukai-no-3-dai-nyuusu-wo-sentei-s-bd3230/opengraph-image"/>
+        <updated>2026-12-19T01:57:06.000Z</updated>
+        <summary type="html"><![CDATA[prtimes.jpは2026年12月17日、「Azoop、2026年物流業界の3大ニュースを選定 取適法・自動運転・M&amp;amp;A」と報じた。]]></summary>
+        <content type="html"><![CDATA[prtimes.jpは2026年12月17日、「Azoop、2026年物流業界の3大ニュースを選定 取適法・自動運転・M&amp;amp;A」と報じた。]]></content>
+        <published>2026-12-19T01:57:06.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SSK、モビリティDXをテーマにしたセミナーを2027年1月26日に開催へ | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/ssk-mobiritei-dx-wo-teema-nishita-seminaa-wo-2027-nen-1-gats-4824ea</id>
+        <link href="https://physicalainews.jp/news/ssk-mobiritei-dx-wo-teema-nishita-seminaa-wo-2027-nen-1-gats-4824ea"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/ssk-mobiritei-dx-wo-teema-nishita-seminaa-wo-2027-nen-1-gats-4824ea/opengraph-image?239fa34c8367487c" type="image//news/ssk-mobiritei-dx-wo-teema-nishita-seminaa-wo-2027-nen-1-gats-4824ea/opengraph-image"/>
+        <updated>2026-12-19T01:56:01.000Z</updated>
+        <summary type="html"><![CDATA[産経新聞が、SSKのセミナー開催を報じた。開催日は2027年1月26日。本紙の関連記事では、自動車産業を扱う別のセミナー告知も確認できる。]]></summary>
+        <content type="html"><![CDATA[産経新聞が、SSKのセミナー開催を報じた。開催日は2027年1月26日。本紙の関連記事では、自動車産業を扱う別のセミナー告知も確認できる。]]></content>
+        <published>2026-12-19T01:56:01.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ascentiz、外部開発者に外骨格プラットフォームを開放 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/ascentiz-gaibu-kaihatsusha-ni-gaikotsu-kaku-purattofoomu-wo-4ad8a1</id>
+        <link href="https://physicalainews.jp/news/ascentiz-gaibu-kaihatsusha-ni-gaikotsu-kaku-purattofoomu-wo-4ad8a1"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/ascentiz-gaibu-kaihatsusha-ni-gaikotsu-kaku-purattofoomu-wo-4ad8a1/opengraph-image?239fa34c8367487c" type="image//news/ascentiz-gaibu-kaihatsusha-ni-gaikotsu-kaku-purattofoomu-wo-4ad8a1/opengraph-image"/>
+        <updated>2026-12-19T01:55:01.000Z</updated>
+        <summary type="html"><![CDATA[Ascentizが外骨格向け開発基盤を第三者に開放すると、Robotics &amp;amp; Automation Newsが報じた。開発者はB-core Pi 1を介して独自アプリや外部センサーを扱える。動作データへのアクセスとモーター制御の要求は、安全制約の下で提供される。]]></summary>
+        <content type="html"><![CDATA[Ascentizが外骨格向け開発基盤を第三者に開放すると、Robotics &amp;amp; Automation Newsが報じた。開発者はB-core Pi 1を介して独自アプリや外部センサーを扱える。動作データへのアクセスとモーター制御の要求は、安全制約の下で提供される。]]></content>
+        <published>2026-12-19T01:55:01.000Z</published>
+    </entry>
+</feed>
