@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://takashinnosuke.github.io/slack_AI_news_bot/</id>
+    <title>AI・ロボティクス技術ニュース RSS</title>
+    <updated>2026-12-26T14:02:01.192Z</updated>
+    <generator>takashinnosuke/slack_AI_news_bot</generator>
+    <link rel="alternate" href="https://takashinnosuke.github.io/slack_AI_news_bot/"/>
+    <link rel="self" href="https://takashinnosuke.github.io/slack_AI_news_bot/feeds/atom.xml"/>
+    <subtitle>AI・ロボティクスに関連するテック情報やニュースをまとめたRSSフィード</subtitle>
+    <logo>https://takashinnosuke.github.io/slack_AI_news_bot/images/icon.png</logo>
+    <icon>https://takashinnosuke.github.io/slack_AI_news_bot/images/favicon.ico</icon>
+    <rights>takashinnosuke/slack_AI_news_bot</rights>
+    <entry>
+        <title type="html"><![CDATA[ミシガン大研究チーム、視触覚皮膚「MoiréSkin」を開発　力検知と剛性調整を一体化 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/mishigan-daikenkyuu-chiimu-shi-shokkaku-hifu-moir-e-skin-wo-9770a1</id>
+        <link href="https://physicalainews.jp/news/mishigan-daikenkyuu-chiimu-shi-shokkaku-hifu-moir-e-skin-wo-9770a1"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/mishigan-daikenkyuu-chiimu-shi-shokkaku-hifu-moir-e-skin-wo-9770a1/opengraph-image?239fa34c8367487c" type="image//news/mishigan-daikenkyuu-chiimu-shi-shokkaku-hifu-moir-e-skin-wo-9770a1/opengraph-image"/>
+        <updated>2026-12-26T12:38:16.000Z</updated>
+        <summary type="html"><![CDATA[leaderobot.comは、ミシガン大研究チームが開発した視触覚皮膚「MoiréSkin」を報じた。二重の光学格子と気腔を組み合わせ、接触検知と皮膚の剛性調整を一体化したという。報道では法線力の誤差が最低3.78mNに達し、研究成果はACM MobiCom 2026に収録されたとしている。]]></summary>
+        <content type="html"><![CDATA[leaderobot.comは、ミシガン大研究チームが開発した視触覚皮膚「MoiréSkin」を報じた。二重の光学格子と気腔を組み合わせ、接触検知と皮膚の剛性調整を一体化したという。報道では法線力の誤差が最低3.78mNに達し、研究成果はACM MobiCom 2026に収録されたとしている。]]></content>
+        <published>2026-12-26T12:38:16.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[卒中後患者向けロボット肢体の研究論文、IJRR特刊掲載と報道 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/sotchuu-koukan-mono-muke-robotto-shitai-no-kenkyuuronbun-ijr-dfa232</id>
+        <link href="https://physicalainews.jp/news/sotchuu-koukan-mono-muke-robotto-shitai-no-kenkyuuronbun-ijr-dfa232"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/sotchuu-koukan-mono-muke-robotto-shitai-no-kenkyuuronbun-ijr-dfa232/opengraph-image?239fa34c8367487c" type="image//news/sotchuu-koukan-mono-muke-robotto-shitai-no-kenkyuuronbun-ijr-dfa232/opengraph-image"/>
+        <updated>2026-12-26T12:37:01.000Z</updated>
+        <summary type="html"><![CDATA[卒中後患者に関する研究論文がIJRR特刊に掲載されたと報じられた。情報源は二次報道で、一次論文本文は提示されていない。臨床効果や実装可能性を評価するには、研究結果の確認が必要だ。]]></summary>
+        <content type="html"><![CDATA[卒中後患者に関する研究論文がIJRR特刊に掲載されたと報じられた。情報源は二次報道で、一次論文本文は提示されていない。臨床効果や実装可能性を評価するには、研究結果の確認が必要だ。]]></content>
+        <published>2026-12-26T12:37:01.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[JDSC、国交省の建設分野フィジカルAI活用推進コンソーシアムに参画 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/jdsc-kokkou-shou-no-kensetsu-bunya-fijikaru-ai-katsuyou-suis-83e3d4</id>
+        <link href="https://physicalainews.jp/news/jdsc-kokkou-shou-no-kensetsu-bunya-fijikaru-ai-katsuyou-suis-83e3d4"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/jdsc-kokkou-shou-no-kensetsu-bunya-fijikaru-ai-katsuyou-suis-83e3d4/opengraph-image?239fa34c8367487c" type="image//news/jdsc-kokkou-shou-no-kensetsu-bunya-fijikaru-ai-katsuyou-suis-83e3d4/opengraph-image"/>
+        <updated>2026-12-26T11:17:22.000Z</updated>
+        <summary type="html"><![CDATA[JDSCが、国土交通省設立の建設分野フィジカルAI活用推進コンソーシアムに参画する。対象として挙げたのは、現場の巡回・記録と資材の小運搬だ。建設現場での具体的な機器構成や実施計画は、提示された記事抜粋では確認できない。]]></summary>
+        <content type="html"><![CDATA[JDSCが、国土交通省設立の建設分野フィジカルAI活用推進コンソーシアムに参画する。対象として挙げたのは、現場の巡回・記録と資材の小運搬だ。建設現場での具体的な機器構成や実施計画は、提示された記事抜粋では確認できない。]]></content>
+        <published>2026-12-26T11:17:22.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ルネサスとATOMがヒューマノイド向け半導体で基本合意、ドーナッツは月25万円でリース | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/runesasu-to-atom-ga-hyuumanoido-muke-handoutai-de-kihon-goui-c46de4</id>
+        <link href="https://physicalainews.jp/news/runesasu-to-atom-ga-hyuumanoido-muke-handoutai-de-kihon-goui-c46de4"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/runesasu-to-atom-ga-hyuumanoido-muke-handoutai-de-kihon-goui-c46de4/opengraph-image?239fa34c8367487c" type="image//news/runesasu-to-atom-ga-hyuumanoido-muke-handoutai-de-kihon-goui-c46de4/opengraph-image"/>
+        <updated>2026-12-26T11:06:31.000Z</updated>
+        <summary type="html"><![CDATA[ルネサスとATOMは、ヒューマノイド向け半導体の開発と製造拠点での活用に向け基本合意した。ドーナッツロボティクスは「cinnamon 2」の月額25万円のリースを開始し、GMOはPSYONIC製ロボットハンドの受注を始めた。同じロボット関連でも、開発検討・リース提供・部品受注と進捗段階は異なる。]]></summary>
+        <content type="html"><![CDATA[ルネサスとATOMは、ヒューマノイド向け半導体の開発と製造拠点での活用に向け基本合意した。ドーナッツロボティクスは「cinnamon 2」の月額25万円のリースを開始し、GMOはPSYONIC製ロボットハンドの受注を始めた。同じロボット関連でも、開発検討・リース提供・部品受注と進捗段階は異なる。]]></content>
+        <published>2026-12-26T11:06:31.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[36Kr、Unitree AIや中国IT大手を扱うロボット市場記事を掲載 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/36kr-unitree-ai-ya-chuugoku-it-oote-wo-atsukau-robotto-shijo-81d47b</id>
+        <link href="https://physicalainews.jp/news/36kr-unitree-ai-ya-chuugoku-it-oote-wo-atsukau-robotto-shijo-81d47b"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/36kr-unitree-ai-ya-chuugoku-it-oote-wo-atsukau-robotto-shijo-81d47b/opengraph-image?239fa34c8367487c" type="image//news/36kr-unitree-ai-ya-chuugoku-it-oote-wo-atsukau-robotto-shijo-81d47b/opengraph-image"/>
+        <updated>2026-12-26T10:37:02.000Z</updated>
+        <summary type="html"><![CDATA[36Krが2026年2月1日、Unitree AIとTencent、Alibaba、ByteDanceを扱うロボット市場の記事を掲載した。提供された抜粋から確認できるのは記事の掲載と題材までで、競争の実態を示す具体的なデータは確認できない。ロボットの利用機会や計算基盤に関する後続の本紙関連記事とは、確認できる事実の種類を分けて読む必要がある。]]></summary>
+        <content type="html"><![CDATA[36Krが2026年2月1日、Unitree AIとTencent、Alibaba、ByteDanceを扱うロボット市場の記事を掲載した。提供された抜粋から確認できるのは記事の掲載と題材までで、競争の実態を示す具体的なデータは確認できない。ロボットの利用機会や計算基盤に関する後続の本紙関連記事とは、確認できる事実の種類を分けて読む必要がある。]]></content>
+        <published>2026-12-26T10:37:02.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[leaderobot.com、人形ロボットの家庭進出をめぐる仿生インタラクションの記事を掲載 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/leaderobot-com-ningyou-robotto-no-katei-shinshutsu-womeguru-a91091</id>
+        <link href="https://physicalainews.jp/news/leaderobot-com-ningyou-robotto-no-katei-shinshutsu-womeguru-a91091"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/leaderobot-com-ningyou-robotto-no-katei-shinshutsu-womeguru-a91091/opengraph-image?239fa34c8367487c" type="image//news/leaderobot-com-ningyou-robotto-no-katei-shinshutsu-womeguru-a91091/opengraph-image"/>
+        <updated>2026-12-26T09:06:28.000Z</updated>
+        <summary type="html"><![CDATA[leaderobot.comが仿生インタラクションを扱う記事を掲載した。記事はインタビュー・論説であり、一次情報の発表ではない。製品の紹介と量産・実運用の実績は分けて捉える必要がある。]]></summary>
+        <content type="html"><![CDATA[leaderobot.comが仿生インタラクションを扱う記事を掲載した。記事はインタビュー・論説であり、一次情報の発表ではない。製品の紹介と量産・実運用の実績は分けて捉える必要がある。]]></content>
+        <published>2026-12-26T09:06:28.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[アバーメディア、マクニカ主催のドローン・フィジカルAIセミナーでソリューション展示へ | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/abaamedia-makunika-shusai-no-doroon-fijikaru-ai-seminaa-de-s-706156</id>
+        <link href="https://physicalainews.jp/news/abaamedia-makunika-shusai-no-doroon-fijikaru-ai-seminaa-de-s-706156"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/abaamedia-makunika-shusai-no-doroon-fijikaru-ai-seminaa-de-s-706156/opengraph-image?239fa34c8367487c" type="image//news/abaamedia-makunika-shusai-no-doroon-fijikaru-ai-seminaa-de-s-706156/opengraph-image"/>
+        <updated>2026-12-26T08:21:43.000Z</updated>
+        <summary type="html"><![CDATA[アバーメディアは、マクニカ主催のドローン・フィジカルAIセミナーで製品・事例を展示する。セミナーは2027年1月14日開催予定で、NVIDIA JetsonによるエッジAIやIsaac Simを用いた検証などを扱う。公表された内容は展示とセミナーの案内であり、個別製品の性能や導入実績は確認できない。]]></summary>
+        <content type="html"><![CDATA[アバーメディアは、マクニカ主催のドローン・フィジカルAIセミナーで製品・事例を展示する。セミナーは2027年1月14日開催予定で、NVIDIA JetsonによるエッジAIやIsaac Simを用いた検証などを扱う。公表された内容は展示とセミナーの案内であり、個別製品の性能や導入実績は確認できない。]]></content>
+        <published>2026-12-26T08:21:43.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Schaeffler、Humanoidの工場向けロボット試験を計画と報道 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/schaeffler-humanoid-no-koujou-muke-robotto-shiken-wo-keikaku-abe4d7</id>
+        <link href="https://physicalainews.jp/news/schaeffler-humanoid-no-koujou-muke-robotto-shiken-wo-keikaku-abe4d7"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/schaeffler-humanoid-no-koujou-muke-robotto-shiken-wo-keikaku-abe4d7/opengraph-image?239fa34c8367487c" type="image//news/schaeffler-humanoid-no-koujou-muke-robotto-shiken-wo-keikaku-abe4d7/opengraph-image"/>
+        <updated>2026-12-26T08:19:54.000Z</updated>
+        <summary type="html"><![CDATA[humanoid.guideは、Schaeffler工場でHumanoidのロボットを試験すると報じた。提供された情報に一次資料はなく、試験の実施状況や成果は確認できない。仕様や導入予測と、工場での稼働を示す証拠は分けて読む必要がある。]]></summary>
+        <content type="html"><![CDATA[humanoid.guideは、Schaeffler工場でHumanoidのロボットを試験すると報じた。提供された情報に一次資料はなく、試験の実施状況や成果は確認できない。仕様や導入予測と、工場での稼働を示す証拠は分けて読む必要がある。]]></content>
+        <published>2026-12-26T08:19:54.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PL Universe Robotics、車輪型ロボット「ProWhite 2.0」を紹介 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/pl-universe-robotics-sharin-kata-robotto-prowhite-2-0-wo-sho-c99563</id>
+        <link href="https://physicalainews.jp/news/pl-universe-robotics-sharin-kata-robotto-prowhite-2-0-wo-sho-c99563"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/pl-universe-robotics-sharin-kata-robotto-prowhite-2-0-wo-sho-c99563/opengraph-image?239fa34c8367487c" type="image//news/pl-universe-robotics-sharin-kata-robotto-prowhite-2-0-wo-sho-c99563/opengraph-image"/>
+        <updated>2026-12-26T08:18:40.000Z</updated>
+        <summary type="html"><![CDATA[humanoid.guideは、PL Universe Roboticsの「ProWhite 2.0」を紹介した。高さ203.5センチ、重量400キログラムで、定格稼働時間は1回の充電で8時間。仕分けと製品組み立てを想定し、車輪移動と昇降式胴体、交換式エンドエフェクターを備える。]]></summary>
+        <content type="html"><![CDATA[humanoid.guideは、PL Universe Roboticsの「ProWhite 2.0」を紹介した。高さ203.5センチ、重量400キログラムで、定格稼働時間は1回の充電で8時間。仕分けと製品組み立てを想定し、車輪移動と昇降式胴体、交換式エンドエフェクターを備える。]]></content>
+        <published>2026-12-26T08:18:40.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Forbes、Amazonの倉庫作業向けロボットを扱う記事を掲載 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/forbes-amazon-no-souko-sagyou-muke-robotto-wo-atsukau-kiji-w-9bcf15</id>
+        <link href="https://physicalainews.jp/news/forbes-amazon-no-souko-sagyou-muke-robotto-wo-atsukau-kiji-w-9bcf15"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/forbes-amazon-no-souko-sagyou-muke-robotto-wo-atsukau-kiji-w-9bcf15/opengraph-image?239fa34c8367487c" type="image//news/forbes-amazon-no-souko-sagyou-muke-robotto-wo-atsukau-kiji-w-9bcf15/opengraph-image"/>
+        <updated>2026-12-26T07:06:12.000Z</updated>
+        <summary type="html"><![CDATA[Forbesが2026年12月26日、Amazonの倉庫作業向けロボットを扱う記事を掲載した。掲載の事実だけでは、ロボットの仕様や倉庫での運用実績は確認できない。本紙関連記事では、Amazon関連のロボット報道にも異なる段階・種類がある。]]></summary>
+        <content type="html"><![CDATA[Forbesが2026年12月26日、Amazonの倉庫作業向けロボットを扱う記事を掲載した。掲載の事実だけでは、ロボットの仕様や倉庫での運用実績は確認できない。本紙関連記事では、Amazon関連のロボット報道にも異なる段階・種類がある。]]></content>
+        <published>2026-12-26T07:06:12.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[アスメック、医療画像・産業検査・ロボット向けHoloscan製品群を紹介 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/asumekku-iryou-gazou-sangyou-kensa-robotto-muke-holoscan-sei-01ddaf</id>
+        <link href="https://physicalainews.jp/news/asumekku-iryou-gazou-sangyou-kensa-robotto-muke-holoscan-sei-01ddaf"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/asumekku-iryou-gazou-sangyou-kensa-robotto-muke-holoscan-sei-01ddaf/opengraph-image?239fa34c8367487c" type="image//news/asumekku-iryou-gazou-sangyou-kensa-robotto-muke-holoscan-sei-01ddaf/opengraph-image"/>
+        <updated>2026-12-26T05:06:29.000Z</updated>
+        <summary type="html"><![CDATA[アスメックは、医療画像・産業検査・ロボットのリアルタイムAI処理を支える「NVIDIA Holoscanエコシステム」を紹介した。主ソースの見出しは、ホスト側からセンサー入力までを製品群で支える構成を掲げる。個別製品の型番や処理性能などは、提供された主ソースでは確認できない。]]></summary>
+        <content type="html"><![CDATA[アスメックは、医療画像・産業検査・ロボットのリアルタイムAI処理を支える「NVIDIA Holoscanエコシステム」を紹介した。主ソースの見出しは、ホスト側からセンサー入力までを製品群で支える構成を掲げる。個別製品の型番や処理性能などは、提供された主ソースでは確認できない。]]></content>
+        <published>2026-12-26T05:06:29.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AXIBOの人型ロボットを巡る動きをleaderobot.comが報道 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/axibo-no-hitogata-robotto-wo-meguru-ugoki-wo-leaderobot-com-d5049f</id>
+        <link href="https://physicalainews.jp/news/axibo-no-hitogata-robotto-wo-meguru-ugoki-wo-leaderobot-com-d5049f"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/axibo-no-hitogata-robotto-wo-meguru-ugoki-wo-leaderobot-com-d5049f/opengraph-image?239fa34c8367487c" type="image//news/axibo-no-hitogata-robotto-wo-meguru-ugoki-wo-leaderobot-com-d5049f/opengraph-image"/>
+        <updated>2026-12-26T04:06:17.000Z</updated>
+        <summary type="html"><![CDATA[leaderobot.comがAXIBOの人型ロボットを巡る動きを報じた。本紙の直近の記事では、同社の複数の機体が個別に紹介されている。機体間の共通基盤や事業上の位置づけは、掲載情報だけでは判断できない。]]></summary>
+        <content type="html"><![CDATA[leaderobot.comがAXIBOの人型ロボットを巡る動きを報じた。本紙の直近の記事では、同社の複数の機体が個別に紹介されている。機体間の共通基盤や事業上の位置づけは、掲載情報だけでは判断できない。]]></content>
+        <published>2026-12-26T04:06:17.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[産経新聞、サイボーグ昆虫の災害捜索向け研究を報道 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/sankeishinbun-saiboogu-konchuu-no-saigai-sousaku-muke-kenkyu-78ec7d</id>
+        <link href="https://physicalainews.jp/news/sankeishinbun-saiboogu-konchuu-no-saigai-sousaku-muke-kenkyu-78ec7d"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/sankeishinbun-saiboogu-konchuu-no-saigai-sousaku-muke-kenkyu-78ec7d/opengraph-image?239fa34c8367487c" type="image//news/sankeishinbun-saiboogu-konchuu-no-saigai-sousaku-muke-kenkyu-78ec7d/opengraph-image"/>
+        <updated>2026-12-26T01:50:28.000Z</updated>
+        <summary type="html"><![CDATA[産経新聞が、サイボーグ昆虫を災害捜索に生かす研究について報じた。提供された資料は二次報道の抜粋で、研究の一次資料は含まれていない。実用性や研究の新規性を判断するには、原典と試験条件の確認が必要だ。]]></summary>
+        <content type="html"><![CDATA[産経新聞が、サイボーグ昆虫を災害捜索に生かす研究について報じた。提供された資料は二次報道の抜粋で、研究の一次資料は含まれていない。実用性や研究の新規性を判断するには、原典と試験条件の確認が必要だ。]]></content>
+        <published>2026-12-26T01:50:28.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[大和インフラロボティクス、国交省のフィジカルAI活用推進コンソーシアムに参画 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/yamato-infuraroboteikusu-kokkou-shou-no-fijikaru-ai-katsuyou-f159e3</id>
+        <link href="https://physicalainews.jp/news/yamato-infuraroboteikusu-kokkou-shou-no-fijikaru-ai-katsuyou-f159e3"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/yamato-infuraroboteikusu-kokkou-shou-no-fijikaru-ai-katsuyou-f159e3/opengraph-image?239fa34c8367487c" type="image//news/yamato-infuraroboteikusu-kokkou-shou-no-fijikaru-ai-katsuyou-f159e3/opengraph-image"/>
+        <updated>2026-12-26T01:49:09.000Z</updated>
+        <summary type="html"><![CDATA[大和インフラロボティクスが、国交省の建設分野向けコンソーシアムに参画した。「人力作業支援プロジェクトチーム」のプロジェクト会員として、共通課題の検討に加わる。検討対象には構造物点検や巡視・点検のデータ仕様、実証の検証方法、ガイドライン案が含まれる。]]></summary>
+        <content type="html"><![CDATA[大和インフラロボティクスが、国交省の建設分野向けコンソーシアムに参画した。「人力作業支援プロジェクトチーム」のプロジェクト会員として、共通課題の検討に加わる。検討対象には構造物点検や巡視・点検のデータ仕様、実証の検証方法、ガイドライン案が含まれる。]]></content>
+        <published>2026-12-26T01:49:09.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Robot Studioの「NANO HAND」、humanoid.guideが紹介 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/the-robot-studio-no-nano-hand-humanoid-guide-ga-shoukai-640c53</id>
+        <link href="https://physicalainews.jp/news/the-robot-studio-no-nano-hand-humanoid-guide-ga-shoukai-640c53"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/the-robot-studio-no-nano-hand-humanoid-guide-ga-shoukai-640c53/opengraph-image?239fa34c8367487c" type="image//news/the-robot-studio-no-nano-hand-humanoid-guide-ga-shoukai-640c53/opengraph-image"/>
+        <updated>2026-12-26T01:47:56.000Z</updated>
+        <summary type="html"><![CDATA[humanoid.guideがThe Robot Studioの「NANO HAND」を紹介する記事を掲載した。本紙が参照できるのは二次報道で、公式発表は提示されていない。本紙の関連記事にある完成品ロボットアームの販売とは、確認できる事業段階が異なる。]]></summary>
+        <content type="html"><![CDATA[humanoid.guideがThe Robot Studioの「NANO HAND」を紹介する記事を掲載した。本紙が参照できるのは二次報道で、公式発表は提示されていない。本紙の関連記事にある完成品ロボットアームの販売とは、確認できる事業段階が異なる。]]></content>
+        <published>2026-12-26T01:47:56.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MONOist、年末年始向けに「次のモノづくり」関連記事を選定 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/monoist-nenmatsunenshi-muke-ni-tsugino-mono-zukuri-kanrenkij-2d3072</id>
+        <link href="https://physicalainews.jp/news/monoist-nenmatsunenshi-muke-ni-tsugino-mono-zukuri-kanrenkij-2d3072"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/monoist-nenmatsunenshi-muke-ni-tsugino-mono-zukuri-kanrenkij-2d3072/opengraph-image?239fa34c8367487c" type="image//news/monoist-nenmatsunenshi-muke-ni-tsugino-mono-zukuri-kanrenkij-2d3072/opengraph-image"/>
+        <updated>2026-12-25T22:46:42.000Z</updated>
+        <summary type="html"><![CDATA[ITmediaのMONOistが、年末年始に読みたい記事を選んだ。対象は2026年12月21〜25日に公開された記事だ。単独の技術発表ではなく、年末の関連記事企画である。]]></summary>
+        <content type="html"><![CDATA[ITmediaのMONOistが、年末年始に読みたい記事を選んだ。対象は2026年12月21〜25日に公開された記事だ。単独の技術発表ではなく、年末の関連記事企画である。]]></content>
+        <published>2026-12-25T22:46:42.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Primax Tymphany、車外デジタルミラー型センサーポッドをCES 2027で披露へ | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/primax-tymphany-shagai-dejitarumiraa-kata-sensaapoddo-wo-ces-e6d81c</id>
+        <link href="https://physicalainews.jp/news/primax-tymphany-shagai-dejitarumiraa-kata-sensaapoddo-wo-ces-e6d81c"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/primax-tymphany-shagai-dejitarumiraa-kata-sensaapoddo-wo-ces-e6d81c/opengraph-image?239fa34c8367487c" type="image//news/primax-tymphany-shagai-dejitarumiraa-kata-sensaapoddo-wo-ces-e6d81c/opengraph-image"/>
+        <updated>2026-12-25T22:40:33.000Z</updated>
+        <summary type="html"><![CDATA[Primax Tymphany GroupはCES 2027で、車外デジタルミラー型の「Sensor Pod Concept」を紹介する。カメラ、マイク、トランスデューサーを一つのモジュールに統合し、物体検知や車外音声機能に対応するとしている。展示はラスベガス・コンベンションセンターのウエストホール、ブース7324で行う予定だ。]]></summary>
+        <content type="html"><![CDATA[Primax Tymphany GroupはCES 2027で、車外デジタルミラー型の「Sensor Pod Concept」を紹介する。カメラ、マイク、トランスデューサーを一つのモジュールに統合し、物体検知や車外音声機能に対応するとしている。展示はラスベガス・コンベンションセンターのウエストホール、ブース7324で行う予定だ。]]></content>
+        <published>2026-12-25T22:40:33.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[jidounten-lab.com、「法定速度を守るロボタクシー」に関する記事を掲載 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/jidounten-lab-com-houteisokudo-wo-mamoru-robotakushii-ni-kan-713570</id>
+        <link href="https://physicalainews.jp/news/jidounten-lab-com-houteisokudo-wo-mamoru-robotakushii-ni-kan-713570"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/jidounten-lab-com-houteisokudo-wo-mamoru-robotakushii-ni-kan-713570/opengraph-image?239fa34c8367487c" type="image//news/jidounten-lab-com-houteisokudo-wo-mamoru-robotakushii-ni-kan-713570/opengraph-image"/>
+        <updated>2026-12-25T22:40:25.000Z</updated>
+        <summary type="html"><![CDATA[jidounten-lab.comが2026年12月26日、ロボタクシーを巡る記事を掲載した。記事掲載の事実と、車両の実運用や性能が確認された事実は分けて扱う必要がある。本紙の過去報道と照らす際も、計画・規制手続き・運行実績を区別する。]]></summary>
+        <content type="html"><![CDATA[jidounten-lab.comが2026年12月26日、ロボタクシーを巡る記事を掲載した。記事掲載の事実と、車両の実運用や性能が確認された事実は分けて扱う必要がある。本紙の過去報道と照らす際も、計画・規制手続き・運行実績を区別する。]]></content>
+        <published>2026-12-25T22:40:25.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[VWグループ、独自設計の車載チップ「Lambda 51°」を共同開発へ | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/vw-guruupu-dokuji-sekkei-no-shasai-chippu-lambda-51-wo-kyoud-983604</id>
+        <link href="https://physicalainews.jp/news/vw-guruupu-dokuji-sekkei-no-shasai-chippu-lambda-51-wo-kyoud-983604"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/vw-guruupu-dokuji-sekkei-no-shasai-chippu-lambda-51-wo-kyoud-983604/opengraph-image?239fa34c8367487c" type="image//news/vw-guruupu-dokuji-sekkei-no-shasai-chippu-lambda-51-wo-kyoud-983604/opengraph-image"/>
+        <updated>2026-12-25T22:39:14.000Z</updated>
+        <summary type="html"><![CDATA[VWグループが車載チップ群「Lambda 51°」を複数の海外テクノロジーパートナーと共同開発する計画だ。研究開発の中核はドレスデンのトランスペアレント・ファクトリーに置き、製造は外部に委ねる。自社ソフトウェアを起点とする設計を、全ブランド・全プラットフォームへ広げる構想である。]]></summary>
+        <content type="html"><![CDATA[VWグループが車載チップ群「Lambda 51°」を複数の海外テクノロジーパートナーと共同開発する計画だ。研究開発の中核はドレスデンのトランスペアレント・ファクトリーに置き、製造は外部に委ねる。自社ソフトウェアを起点とする設計を、全ブランド・全プラットフォームへ広げる構想である。]]></content>
+        <published>2026-12-25T22:39:14.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[FORT Robotics、CES 2027で約2000マイル離れた車両の遠隔運転デモを実施へ | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/fort-robotics-ces-2027-de-yaku-2000-mairu-hanare-ta-sharyou-20c620</id>
+        <link href="https://physicalainews.jp/news/fort-robotics-ces-2027-de-yaku-2000-mairu-hanare-ta-sharyou-20c620"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/fort-robotics-ces-2027-de-yaku-2000-mairu-hanare-ta-sharyou-20c620/opengraph-image?239fa34c8367487c" type="image//news/fort-robotics-ces-2027-de-yaku-2000-mairu-hanare-ta-sharyou-20c620/opengraph-image"/>
+        <updated>2026-12-25T22:39:11.000Z</updated>
+        <summary type="html"><![CDATA[FORT RoboticsはCES 2027で、会場から約2000マイル（約3200km）離れた車両を遠隔運転するデモを予定する。車両はピッツバーグにあり、ラスベガスのブースから実時間で操作する計画だ。通信劣化時の安全停止や車載センサーによる障害物監視も、デモの仕組みに含まれる。]]></summary>
+        <content type="html"><![CDATA[FORT RoboticsはCES 2027で、会場から約2000マイル（約3200km）離れた車両を遠隔運転するデモを予定する。車両はピッツバーグにあり、ラスベガスのブースから実時間で操作する計画だ。通信劣化時の安全停止や車載センサーによる障害物監視も、デモの仕組みに含まれる。]]></content>
+        <published>2026-12-25T22:39:11.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[BRJ、伊東市でTOCKLEの実証実験　車両20台を導入 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/brj-itou-shi-de-tockle-no-jisshou-jikken-sharyou-20-dai-wo-d-df19bc</id>
+        <link href="https://physicalainews.jp/news/brj-itou-shi-de-tockle-no-jisshou-jikken-sharyou-20-dai-wo-d-df19bc"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/brj-itou-shi-de-tockle-no-jisshou-jikken-sharyou-20-dai-wo-d-df19bc/opengraph-image?239fa34c8367487c" type="image//news/brj-itou-shi-de-tockle-no-jisshou-jikken-sharyou-20-dai-wo-d-df19bc/opengraph-image"/>
+        <updated>2026-12-25T22:38:23.000Z</updated>
+        <summary type="html"><![CDATA[BRJの三輪電動ボードシート「TOCKLE」を使う実証実験が伊東市で始まった。車両は20台で、期間は2027年2月10日まで。交通結節点で公共交通を補う移動手段として運用する。]]></summary>
+        <content type="html"><![CDATA[BRJの三輪電動ボードシート「TOCKLE」を使う実証実験が伊東市で始まった。車両は20台で、期間は2027年2月10日まで。交通結節点で公共交通を補う移動手段として運用する。]]></content>
+        <published>2026-12-25T22:38:23.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[TOPPAN、ガラスコアFC-BGA基板を展示　ガラスの割れを防ぐ加工に成功 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/toppan-garasukoa-fc-bga-kiban-wo-tenji-garasu-no-ware-wo-fus-fcf63a</id>
+        <link href="https://physicalainews.jp/news/toppan-garasukoa-fc-bga-kiban-wo-tenji-garasu-no-ware-wo-fus-fcf63a"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/toppan-garasukoa-fc-bga-kiban-wo-tenji-garasu-no-ware-wo-fus-fcf63a/opengraph-image?239fa34c8367487c" type="image//news/toppan-garasukoa-fc-bga-kiban-wo-tenji-garasu-no-ware-wo-fus-fcf63a/opengraph-image"/>
+        <updated>2026-12-25T22:38:04.000Z</updated>
+        <summary type="html"><![CDATA[TOPPANはSEMICON Japan 2026でガラスコアFC-BGA基板を展示した。ITmediaは、ガラスの割れを防ぐ加工に成功したと報じた。ガラスパネルをコア材に用いる基板の加工技術が焦点となる。]]></summary>
+        <content type="html"><![CDATA[TOPPANはSEMICON Japan 2026でガラスコアFC-BGA基板を展示した。ITmediaは、ガラスの割れを防ぐ加工に成功したと報じた。ガラスパネルをコア材に用いる基板の加工技術が焦点となる。]]></content>
+        <published>2026-12-25T22:38:04.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[日経クロステック、ugoのロボット開発で上半身重視と報道 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/nikkei-kurosutekku-ugo-no-robotto-kaihatsu-senryaku-wo-houdo-193426</id>
+        <link href="https://physicalainews.jp/news/nikkei-kurosutekku-ugo-no-robotto-kaihatsu-senryaku-wo-houdo-193426"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/nikkei-kurosutekku-ugo-no-robotto-kaihatsu-senryaku-wo-houdo-193426/opengraph-image?239fa34c8367487c" type="image//news/nikkei-kurosutekku-ugo-no-robotto-kaihatsu-senryaku-wo-houdo-193426/opengraph-image"/>
+        <updated>2026-12-25T22:37:04.000Z</updated>
+        <summary type="html"><![CDATA[日経クロステックはugoのロボット開発を報じた。記事の見出しは、家事から警備への用途の移行を「転職」と表現した。二足歩行より上半身を重視するとの見出しだが、具体的な仕様は確認できない。]]></summary>
+        <content type="html"><![CDATA[日経クロステックはugoのロボット開発を報じた。記事の見出しは、家事から警備への用途の移行を「転職」と表現した。二足歩行より上半身を重視するとの見出しだが、具体的な仕様は確認できない。]]></content>
+        <published>2026-12-25T22:37:04.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[UMAのロボットハンド「Astro V0」、humanoid.guide評価で8/10 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/uma-no-robottohando-astro-v0-humanoid-guide-hyouka-de-8-10-70e35d</id>
+        <link href="https://physicalainews.jp/news/uma-no-robottohando-astro-v0-humanoid-guide-hyouka-de-8-10-70e35d"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/uma-no-robottohando-astro-v0-humanoid-guide-hyouka-de-8-10-70e35d/opengraph-image?239fa34c8367487c" type="image//news/uma-no-robottohando-astro-v0-humanoid-guide-hyouka-de-8-10-70e35d/opengraph-image"/>
+        <updated>2026-12-25T21:08:38.000Z</updated>
+        <summary type="html"><![CDATA[humanoid.guideがUMAのロボットハンド「Astro V0」を紹介した。同サイトのHand Scoreは8/10で、自由度と強度は各4/5。評価点は実測値や特定作業の試験結果を示すものではない。]]></summary>
+        <content type="html"><![CDATA[humanoid.guideがUMAのロボットハンド「Astro V0」を紹介した。同サイトのHand Scoreは8/10で、自由度と強度は各4/5。評価点は実測値や特定作業の試験結果を示すものではない。]]></content>
+        <published>2026-12-25T21:08:38.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[humanoid.guide、Oversonic Roboticsの産業用ヒューマノイド「RoBee R」を紹介 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/humanoid-guide-oversonic-robotics-no-sangyouyou-hyuumanoido-178324</id>
+        <link href="https://physicalainews.jp/news/humanoid-guide-oversonic-robotics-no-sangyouyou-hyuumanoido-178324"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/humanoid-guide-oversonic-robotics-no-sangyouyou-hyuumanoido-178324/opengraph-image?239fa34c8367487c" type="image//news/humanoid-guide-oversonic-robotics-no-sangyouyou-hyuumanoido-178324/opengraph-image"/>
+        <updated>2026-12-25T21:08:26.000Z</updated>
+        <summary type="html"><![CDATA[humanoid.guideが2026年12月25日、Oversonic Roboticsの「RoBee R」を紹介した。記事によると、全高199cm、重量293kgで、両腕使用時の可搬重量は最大15kg。車輪型移動ベースを備え、自律走行速度は最大1.2m/s、稼働時間は1回の充電で8時間とされる。]]></summary>
+        <content type="html"><![CDATA[humanoid.guideが2026年12月25日、Oversonic Roboticsの「RoBee R」を紹介した。記事によると、全高199cm、重量293kgで、両腕使用時の可搬重量は最大15kg。車輪型移動ベースを備え、自律走行速度は最大1.2m/s、稼働時間は1回の充電で8時間とされる。]]></content>
+        <published>2026-12-25T21:08:26.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[36Kr、AgiBotがUnitreeを追い越したか問う記事 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/36kr-agibot-to-unitree-no-hikakukiji-wo-keisai-f56b93</id>
+        <link href="https://physicalainews.jp/news/36kr-agibot-to-unitree-no-hikakukiji-wo-keisai-f56b93"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/36kr-agibot-to-unitree-no-hikakukiji-wo-keisai-f56b93/opengraph-image?239fa34c8367487c" type="image//news/36kr-agibot-to-unitree-no-hikakukiji-wo-keisai-f56b93/opengraph-image"/>
+        <updated>2026-12-25T16:36:50.000Z</updated>
+        <summary type="html"><![CDATA[36Krは、AgiBotがUnitreeを追い越したかを問う記事を掲載した。]]></summary>
+        <content type="html"><![CDATA[36Krは、AgiBotがUnitreeを追い越したかを問う記事を掲載した。]]></content>
+        <published>2026-12-25T16:36:50.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[leaderobot.com、原力霊機のDexLoop公開を報道 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/leaderobot-com-hara-chikara-reiki-no-dexloop-koukai-wo-houdo-19696a</id>
+        <link href="https://physicalainews.jp/news/leaderobot-com-hara-chikara-reiki-no-dexloop-koukai-wo-houdo-19696a"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/leaderobot-com-hara-chikara-reiki-no-dexloop-koukai-wo-houdo-19696a/opengraph-image?239fa34c8367487c" type="image//news/leaderobot-com-hara-chikara-reiki-no-dexloop-koukai-wo-houdo-19696a/opengraph-image"/>
+        <updated>2026-12-25T11:36:36.000Z</updated>
+        <summary type="html"><![CDATA[leaderobot.comが原力霊機によるDexLoop公開を報じた。提示された資料に公式発表やGitHubの本文はなく、技術内容や実装状況は確認できない。評価には、公開資料と実機運用の指標を分けた確認が必要だ。]]></summary>
+        <content type="html"><![CDATA[leaderobot.comが原力霊機によるDexLoop公開を報じた。提示された資料に公式発表やGitHubの本文はなく、技術内容や実装状況は確認できない。評価には、公開資料と実機運用の指標を分けた確認が必要だ。]]></content>
+        <published>2026-12-25T11:36:36.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ゲットワークス、NVIDIA HGX B300搭載ノードを閉域網「GWX」経由で台数限定提供 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/gettowaakusu-nvidia-hgx-b300-tousai-noodo-wo-heiiki-ami-gwx-26ef31</id>
+        <link href="https://physicalainews.jp/news/gettowaakusu-nvidia-hgx-b300-tousai-noodo-wo-heiiki-ami-gwx-26ef31"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/gettowaakusu-nvidia-hgx-b300-tousai-noodo-wo-heiiki-ami-gwx-26ef31/opengraph-image?239fa34c8367487c" type="image//news/gettowaakusu-nvidia-hgx-b300-tousai-noodo-wo-heiiki-ami-gwx-26ef31/opengraph-image"/>
+        <updated>2026-12-25T11:18:05.000Z</updated>
+        <summary type="html"><![CDATA[ゲットワークスが、NVIDIA HGX B300搭載ノードの台数限定提供を発表した。接続経路には、PQC対応版の閉域網サービス「GWX」を用いる。NASサービスとハウジングも拡充するとしている。]]></summary>
+        <content type="html"><![CDATA[ゲットワークスが、NVIDIA HGX B300搭載ノードの台数限定提供を発表した。接続経路には、PQC対応版の閉域網サービス「GWX」を用いる。NASサービスとハウジングも拡充するとしている。]]></content>
+        <published>2026-12-25T11:18:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[広島のWEAVE、人型ロボット「ぎんちゃん」でフィジカルAIに参入 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/hiroshima-no-weave-hitogata-robotto-ginchan-de-fijikaru-ai-n-67278e</id>
+        <link href="https://physicalainews.jp/news/hiroshima-no-weave-hitogata-robotto-ginchan-de-fijikaru-ai-n-67278e"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/hiroshima-no-weave-hitogata-robotto-ginchan-de-fijikaru-ai-n-67278e/opengraph-image?239fa34c8367487c" type="image//news/hiroshima-no-weave-hitogata-robotto-ginchan-de-fijikaru-ai-n-67278e/opengraph-image"/>
+        <updated>2026-12-25T11:17:49.000Z</updated>
+        <summary type="html"><![CDATA[広島のAI研修会社WEAVEが、人型ロボット「ぎんちゃん」を迎えてフィジカルAIに参入した。同社はロボットをイベントに貸し出し、実証実験への協力を始める。ロボットの利用機会を提供する取り組みだが、実験の対象や運用条件は確認できる情報に記載がない。]]></summary>
+        <content type="html"><![CDATA[広島のAI研修会社WEAVEが、人型ロボット「ぎんちゃん」を迎えてフィジカルAIに参入した。同社はロボットをイベントに貸し出し、実証実験への協力を始める。ロボットの利用機会を提供する取り組みだが、実験の対象や運用条件は確認できる情報に記載がない。]]></content>
+        <published>2026-12-25T11:17:49.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[アドバンテック、AMDのRyzen AI Embedded P100シリーズ搭載ボード3製品を発売へ | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/adobantekku-amd-no-ryzen-ai-embedded-p100-shiriizu-tousai-bo-d88f69</id>
+        <link href="https://physicalainews.jp/news/adobantekku-amd-no-ryzen-ai-embedded-p100-shiriizu-tousai-bo-d88f69"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/adobantekku-amd-no-ryzen-ai-embedded-p100-shiriizu-tousai-bo-d88f69/opengraph-image?239fa34c8367487c" type="image//news/adobantekku-amd-no-ryzen-ai-embedded-p100-shiriizu-tousai-bo-d88f69/opengraph-image"/>
+        <updated>2026-12-25T11:08:37.000Z</updated>
+        <summary type="html"><![CDATA[アドバンテックが、AMD Ryzen AI Embedded P100シリーズを採用するエッジAI向けボード3製品を順次発売する。記事が製品名と発売時期を挙げたのは、3.5インチのシングルボードコンピュータ「MIO-5380」だ。ボードの仕様や用途ごとの性能は、提供された記事本文からは確認できない。]]></summary>
+        <content type="html"><![CDATA[アドバンテックが、AMD Ryzen AI Embedded P100シリーズを採用するエッジAI向けボード3製品を順次発売する。記事が製品名と発売時期を挙げたのは、3.5インチのシングルボードコンピュータ「MIO-5380」だ。ボードの仕様や用途ごとの性能は、提供された記事本文からは確認できない。]]></content>
+        <published>2026-12-25T11:08:37.000Z</published>
+    </entry>
+</feed>
