@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://takashinnosuke.github.io/slack_AI_news_bot/</id>
+    <title>AI・ロボティクス技術ニュース RSS</title>
+    <updated>2027-01-02T15:58:44.986Z</updated>
+    <generator>takashinnosuke/slack_AI_news_bot</generator>
+    <link rel="alternate" href="https://takashinnosuke.github.io/slack_AI_news_bot/"/>
+    <link rel="self" href="https://takashinnosuke.github.io/slack_AI_news_bot/feeds/atom.xml"/>
+    <subtitle>AI・ロボティクスに関連するテック情報やニュースをまとめたRSSフィード</subtitle>
+    <logo>https://takashinnosuke.github.io/slack_AI_news_bot/images/icon.png</logo>
+    <icon>https://takashinnosuke.github.io/slack_AI_news_bot/images/favicon.ico</icon>
+    <rights>takashinnosuke/slack_AI_news_bot</rights>
+    <entry>
+        <title type="html"><![CDATA[NVIDIA、動画から編集可能な3Dシーンを作る「SceneAnything」を発表 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/nvidia-douga-kara-henshuukanou-na-3d-shiin-wo-tsukuru-scenea-8e7f00</id>
+        <link href="https://physicalainews.jp/news/nvidia-douga-kara-henshuukanou-na-3d-shiin-wo-tsukuru-scenea-8e7f00"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/nvidia-douga-kara-henshuukanou-na-3d-shiin-wo-tsukuru-scenea-8e7f00/opengraph-image?239fa34c8367487c" type="image//news/nvidia-douga-kara-henshuukanou-na-3d-shiin-wo-tsukuru-scenea-8e7f00/opengraph-image"/>
+        <updated>2027-01-02T11:29:11.000Z</updated>
+        <summary type="html"><![CDATA[GIGAZINEは2027年1月2日、NVIDIAの3Dシーン生成システム「SceneAnything」を報じた。動画から、Blenderで編集できる3Dシーンを作成する。人物や機械の動きを保ったシーン生成や、ロボット開発用シミュレーションへの利用例も紹介した。]]></summary>
+        <content type="html"><![CDATA[GIGAZINEは2027年1月2日、NVIDIAの3Dシーン生成システム「SceneAnything」を報じた。動画から、Blenderで編集できる3Dシーンを作成する。人物や機械の動きを保ったシーン生成や、ロボット開発用シミュレーションへの利用例も紹介した。]]></content>
+        <published>2027-01-02T11:29:11.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[humanoid.guide、Sarcomere Dynamicsの「Talos Hand」を扱う記事を掲載 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/humanoid-guide-sarcomere-dynamics-no-talos-hand-wo-atsukau-k-716476</id>
+        <link href="https://physicalainews.jp/news/humanoid-guide-sarcomere-dynamics-no-talos-hand-wo-atsukau-k-716476"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/humanoid-guide-sarcomere-dynamics-no-talos-hand-wo-atsukau-k-716476/opengraph-image?239fa34c8367487c" type="image//news/humanoid-guide-sarcomere-dynamics-no-talos-hand-wo-atsukau-k-716476/opengraph-image"/>
+        <updated>2027-01-02T11:27:04.000Z</updated>
+        <summary type="html"><![CDATA[humanoid.guideがSarcomere Dynamicsの「Talos Hand」を扱う記事を掲載した。本紙関連記事では、同社の別製品「ARTUS Dex」が取り上げられている。製品評価を実作業で判断するには、評価の再現性や適用条件が論点となる。]]></summary>
+        <content type="html"><![CDATA[humanoid.guideがSarcomere Dynamicsの「Talos Hand」を扱う記事を掲載した。本紙関連記事では、同社の別製品「ARTUS Dex」が取り上げられている。製品評価を実作業で判断するには、評価の再現性や適用条件が論点となる。]]></content>
+        <published>2027-01-02T11:27:04.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Micron、2027年度の中国売上比率を10%未満と予想 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/micron-2027-nendo-no-chuugoku-uriage-hiritsu-wo-10-miman-to-298dec</id>
+        <link href="https://physicalainews.jp/news/micron-2027-nendo-no-chuugoku-uriage-hiritsu-wo-10-miman-to-298dec"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/micron-2027-nendo-no-chuugoku-uriage-hiritsu-wo-10-miman-to-298dec/opengraph-image?239fa34c8367487c" type="image//news/micron-2027-nendo-no-chuugoku-uriage-hiritsu-wo-10-miman-to-298dec/opengraph-image"/>
+        <updated>2027-01-02T11:20:50.000Z</updated>
+        <summary type="html"><![CDATA[Micronは、2027年度の売上高に占める中国の割合を10%未満と見込む。2026年度年次報告書の「中国・香港に本社を置く企業」の売上比率は11%だった。両者は地域の定義が同じとは限らず、単純比較には注意が要る。]]></summary>
+        <content type="html"><![CDATA[Micronは、2027年度の売上高に占める中国の割合を10%未満と見込む。2026年度年次報告書の「中国・香港に本社を置く企業」の売上比率は11%だった。両者は地域の定義が同じとは限らず、単純比較には注意が要る。]]></content>
+        <published>2027-01-02T11:20:50.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[TechInsights、2026年版メモリー市場見通しレポートを公開 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/techinsights-2026-nenban-memorii-shijou-mitooshi-repooto-wo-759e46</id>
+        <link href="https://physicalainews.jp/news/techinsights-2026-nenban-memorii-shijou-mitooshi-repooto-wo-759e46"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/techinsights-2026-nenban-memorii-shijou-mitooshi-repooto-wo-759e46/opengraph-image?239fa34c8367487c" type="image//news/techinsights-2026-nenban-memorii-shijou-mitooshi-repooto-wo-759e46/opengraph-image"/>
+        <updated>2027-01-02T11:19:47.000Z</updated>
+        <summary type="html"><![CDATA[TechInsightsは2026年版のメモリー市場見通しレポートを公開した。対象はDRAM、NAND、新興メモリーで、技術と市場の動向を扱う。市場予測と、企業の生産・出荷実績は分けて検証する必要がある。]]></summary>
+        <content type="html"><![CDATA[TechInsightsは2026年版のメモリー市場見通しレポートを公開した。対象はDRAM、NAND、新興メモリーで、技術と市場の動向を扱う。市場予測と、企業の生産・出荷実績は分けて検証する必要がある。]]></content>
+        <published>2027-01-02T11:19:47.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[TechInsights、「Memory Market Outlook 2027」を掲載 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/techinsights-memory-market-outlook-2027-wo-keisai-5ab889</id>
+        <link href="https://physicalainews.jp/news/techinsights-memory-market-outlook-2027-wo-keisai-5ab889"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/techinsights-memory-market-outlook-2027-wo-keisai-5ab889/opengraph-image?239fa34c8367487c" type="image//news/techinsights-memory-market-outlook-2027-wo-keisai-5ab889/opengraph-image"/>
+        <updated>2027-01-02T11:18:34.000Z</updated>
+        <summary type="html"><![CDATA[TechInsightsが2026年10月22日、「Memory Market Outlook 2027: Five Trends Reshaping HBM, DRAM and NAND」を掲載した。本稿は市場の実績報告ではなく、2027年を扱う展望記事の掲載を伝えるものだ。予測と企業の実行・量産実績を分けて検証する必要がある。]]></summary>
+        <content type="html"><![CDATA[TechInsightsが2026年10月22日、「Memory Market Outlook 2027: Five Trends Reshaping HBM, DRAM and NAND」を掲載した。本稿は市場の実績報告ではなく、2027年を扱う展望記事の掲載を伝えるものだ。予測と企業の実行・量産実績を分けて検証する必要がある。]]></content>
+        <published>2027-01-02T11:18:34.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DJI、ロボットアーム搭載の掃除機「ROMO P2」を発売　24万9,800円から | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/dji-robottoaamu-tousai-no-soujiki-romo-p2-wo-hatsubai-24-man-e53163</id>
+        <link href="https://physicalainews.jp/news/dji-robottoaamu-tousai-no-soujiki-romo-p2-wo-hatsubai-24-man-e53163"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/dji-robottoaamu-tousai-no-soujiki-romo-p2-wo-hatsubai-24-man-e53163/opengraph-image?239fa34c8367487c" type="image//news/dji-robottoaamu-tousai-no-soujiki-romo-p2-wo-hatsubai-24-man-e53163/opengraph-image"/>
+        <updated>2027-01-02T11:17:36.000Z</updated>
+        <summary type="html"><![CDATA[DJIがロボット掃除機「ROMO P2」を発表し、2026年12月28日に販売を始めた。厚さ2mmのケーブル検知や、LiDARセンサーを備えた123°可動のロボットアームを搭載する。希望小売価格は給水タンクバージョンが24万9,800円から。]]></summary>
+        <content type="html"><![CDATA[DJIがロボット掃除機「ROMO P2」を発表し、2026年12月28日に販売を始めた。厚さ2mmのケーブル検知や、LiDARセンサーを備えた123°可動のロボットアームを搭載する。希望小売価格は給水タンクバージョンが24万9,800円から。]]></content>
+        <published>2027-01-02T11:17:36.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[TechInsights、2027年の半導体先端パッケージング・製造見通しを掲載 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/techinsights-2027-nen-no-handoutai-seisan-ha-sentan-pakkeeji-a09954</id>
+        <link href="https://physicalainews.jp/news/techinsights-2027-nen-no-handoutai-seisan-ha-sentan-pakkeeji-a09954"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/techinsights-2027-nen-no-handoutai-seisan-ha-sentan-pakkeeji-a09954/opengraph-image?239fa34c8367487c" type="image//news/techinsights-2027-nen-no-handoutai-seisan-ha-sentan-pakkeeji-a09954/opengraph-image"/>
+        <updated>2027-01-02T08:41:52.000Z</updated>
+        <summary type="html"><![CDATA[TechInsightsが2027年の半導体先端パッケージング・製造を扱う見通し配信を掲載した。本紙の関連記事では、冷却部品やメモリー帯域など、製造能力とは異なる工程・性能指標も報じられている。予測値と実際の供給・量産実績を分けて検証する必要がある。]]></summary>
+        <content type="html"><![CDATA[TechInsightsが2027年の半導体先端パッケージング・製造を扱う見通し配信を掲載した。本紙の関連記事では、冷却部品やメモリー帯域など、製造能力とは異なる工程・性能指標も報じられている。予測値と実際の供給・量産実績を分けて検証する必要がある。]]></content>
+        <published>2027-01-02T08:41:52.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[アサヒ電子、遠隔操作ロボット「kubi 2.0」を国内製造へ　最長4時間駆動 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/asahi-denshi-enkakusousa-robotto-kubi-2-0-wo-kokunaisei-zou-9e78d1</id>
+        <link href="https://physicalainews.jp/news/asahi-denshi-enkakusousa-robotto-kubi-2-0-wo-kokunaisei-zou-9e78d1"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/asahi-denshi-enkakusousa-robotto-kubi-2-0-wo-kokunaisei-zou-9e78d1/opengraph-image?239fa34c8367487c" type="image//news/asahi-denshi-enkakusousa-robotto-kubi-2-0-wo-kokunaisei-zou-9e78d1/opengraph-image"/>
+        <updated>2027-01-02T08:27:52.000Z</updated>
+        <summary type="html"><![CDATA[アサヒ電子が「kubi 2.0」の国内製造を担う。iPresenceは製品企画・ソフトウェア開発、アサヒ電子はハードウェア設計・製造を担当する。左右300度・上下55度の遠隔操作と、AIエージェント連携に対応する。]]></summary>
+        <content type="html"><![CDATA[アサヒ電子が「kubi 2.0」の国内製造を担う。iPresenceは製品企画・ソフトウェア開発、アサヒ電子はハードウェア設計・製造を担当する。左右300度・上下55度の遠隔操作と、AIエージェント連携に対応する。]]></content>
+        <published>2027-01-02T08:27:52.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[humanoid.guide、Faraday Futureの車輪型ヒューマノイド試作機「Faber S」を紹介 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/humanoid-guide-faraday-future-no-sharin-kata-hyuumanoido-shi-8067e1</id>
+        <link href="https://physicalainews.jp/news/humanoid-guide-faraday-future-no-sharin-kata-hyuumanoido-shi-8067e1"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/humanoid-guide-faraday-future-no-sharin-kata-hyuumanoido-shi-8067e1/opengraph-image?239fa34c8367487c" type="image//news/humanoid-guide-faraday-future-no-sharin-kata-hyuumanoido-shi-8067e1/opengraph-image"/>
+        <updated>2027-01-02T08:26:46.000Z</updated>
+        <summary type="html"><![CDATA[humanoid.guideは2027年1月2日、Faraday Future Intelligent Electricの「Faber S」を紹介した。記事では、研究・科学研究・物流向けの車輪型ヒューマノイド試作機として扱っている。同社のヒューマノイド機種やロボット共有事業との関係は、記事からは確認できない。]]></summary>
+        <content type="html"><![CDATA[humanoid.guideは2027年1月2日、Faraday Future Intelligent Electricの「Faber S」を紹介した。記事では、研究・科学研究・物流向けの車輪型ヒューマノイド試作機として扱っている。同社のヒューマノイド機種やロボット共有事業との関係は、記事からは確認できない。]]></content>
+        <published>2027-01-02T08:26:46.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[TeslaのOptimus Gen 3、サッカーなどを行う約159秒の動画を公開とDigital Trends報道 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/tesla-no-optimus-gen-3-sakkaa-nadowo-okonau-yaku-159-byou-no-f3df94</id>
+        <link href="https://physicalainews.jp/news/tesla-no-optimus-gen-3-sakkaa-nadowo-okonau-yaku-159-byou-no-f3df94"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/tesla-no-optimus-gen-3-sakkaa-nadowo-okonau-yaku-159-byou-no-f3df94/opengraph-image?239fa34c8367487c" type="image//news/tesla-no-optimus-gen-3-sakkaa-nadowo-okonau-yaku-159-byou-no-f3df94/opengraph-image"/>
+        <updated>2027-01-02T08:26:09.000Z</updated>
+        <summary type="html"><![CDATA[Digital Trendsは2027年1月2日、TeslaのOptimus Gen 3を映した動画を報じた。動画には屋外でのサッカーや、工場内でのソファ運搬などが映る。自律動作との説明と、継続稼働や販売条件の確認は分けて見る必要がある。]]></summary>
+        <content type="html"><![CDATA[Digital Trendsは2027年1月2日、TeslaのOptimus Gen 3を映した動画を報じた。動画には屋外でのサッカーや、工場内でのソファ運搬などが映る。自律動作との説明と、継続稼働や販売条件の確認は分けて見る必要がある。]]></content>
+        <published>2027-01-02T08:26:09.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Times of India、TeslaのOptimusによるサッカー映像を報道 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/times-of-india-tesla-no-optimus-niyoru-sakkaa-eizou-wo-houdo-f5f1a2</id>
+        <link href="https://physicalainews.jp/news/times-of-india-tesla-no-optimus-niyoru-sakkaa-eizou-wo-houdo-f5f1a2"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/times-of-india-tesla-no-optimus-niyoru-sakkaa-eizou-wo-houdo-f5f1a2/opengraph-image?239fa34c8367487c" type="image//news/times-of-india-tesla-no-optimus-niyoru-sakkaa-eizou-wo-houdo-f5f1a2/opengraph-image"/>
+        <updated>2027-01-02T08:25:24.000Z</updated>
+        <summary type="html"><![CDATA[Times of IndiaがTeslaのOptimusロボットによるサッカー映像を報じた。映像で示される動作と、継続的な現場稼働の証拠は分けて評価する必要がある。本稿は映像報道の意味を、動作・運用・販売条件の区別から考える。]]></summary>
+        <content type="html"><![CDATA[Times of IndiaがTeslaのOptimusロボットによるサッカー映像を報じた。映像で示される動作と、継続的な現場稼働の証拠は分けて評価する必要がある。本稿は映像報道の意味を、動作・運用・販売条件の区別から考える。]]></content>
+        <published>2027-01-02T08:25:24.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tesla AI責任者を巡るOptimus動画の反応、eletric-vehicles.comが報道 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/tesla-ai-sekininsha-wo-meguru-optimus-douga-no-hannou-eletri-008783</id>
+        <link href="https://physicalainews.jp/news/tesla-ai-sekininsha-wo-meguru-optimus-douga-no-hannou-eletri-008783"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/tesla-ai-sekininsha-wo-meguru-optimus-douga-no-hannou-eletri-008783/opengraph-image?239fa34c8367487c" type="image//news/tesla-ai-sekininsha-wo-meguru-optimus-douga-no-hannou-eletri-008783/opengraph-image"/>
+        <updated>2027-01-02T08:24:39.000Z</updated>
+        <summary type="html"><![CDATA[eletric-vehicles.comが2027年1月1日、TeslaのAI責任者とOptimusのサッカー動画を巡る反応を報じた。動画に対する反応と、ロボットの能力を裏づける証拠は分けて評価する必要がある。本紙の過去報道も、動作映像と継続稼働の実績を区別してきた。]]></summary>
+        <content type="html"><![CDATA[eletric-vehicles.comが2027年1月1日、TeslaのAI責任者とOptimusのサッカー動画を巡る反応を報じた。動画に対する反応と、ロボットの能力を裏づける証拠は分けて評価する必要がある。本紙の過去報道も、動作映像と継続稼働の実績を区別してきた。]]></content>
+        <published>2027-01-02T08:24:39.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[FoundationのPhantom MKII、サンフランシスコのEmbarcaderoを歩行 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/foundation-no-phantom-mkii-sanfuranshisuko-no-embarcadero-wo-35a3f3</id>
+        <link href="https://physicalainews.jp/news/foundation-no-phantom-mkii-sanfuranshisuko-no-embarcadero-wo-35a3f3"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/foundation-no-phantom-mkii-sanfuranshisuko-no-embarcadero-wo-35a3f3/opengraph-image?239fa34c8367487c" type="image//news/foundation-no-phantom-mkii-sanfuranshisuko-no-embarcadero-wo-35a3f3/opengraph-image"/>
+        <updated>2027-01-02T08:23:46.000Z</updated>
+        <summary type="html"><![CDATA[Phantom MKIIはPier 28からFerry Plazaまで歩いたと報じられた。映像上の所要時間は1時間17秒で、バッテリー表示は96％から79％に低下した。この1回の外出記録だけでは、負荷を伴う連続稼働時間は評価できない。]]></summary>
+        <content type="html"><![CDATA[Phantom MKIIはPier 28からFerry Plazaまで歩いたと報じられた。映像上の所要時間は1時間17秒で、バッテリー表示は96％から79％に低下した。この1回の外出記録だけでは、負荷を伴う連続稼働時間は評価できない。]]></content>
+        <published>2027-01-02T08:23:46.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[四足歩行ロボットでレモン自動収穫を実演 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/yotsuashi-hokou-robotto-de-remon-jidou-shuukaku-wo-jitsuen-b412f9</id>
+        <link href="https://physicalainews.jp/news/yotsuashi-hokou-robotto-de-remon-jidou-shuukaku-wo-jitsuen-b412f9"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/yotsuashi-hokou-robotto-de-remon-jidou-shuukaku-wo-jitsuen-b412f9/opengraph-image?239fa34c8367487c" type="image//news/yotsuashi-hokou-robotto-de-remon-jidou-shuukaku-wo-jitsuen-b412f9/opengraph-image"/>
+        <updated>2027-01-02T08:22:39.000Z</updated>
+        <summary type="html"><![CDATA[岡山大学は、学生が代表を務める株式会社MOSAdemyが四足歩行ロボットを使ったレモン自動収穫の実証デモを行ったと発表した。]]></summary>
+        <content type="html"><![CDATA[岡山大学は、学生が代表を務める株式会社MOSAdemyが四足歩行ロボットを使ったレモン自動収穫の実証デモを行ったと発表した。]]></content>
+        <published>2027-01-02T08:22:39.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Seeed Studio、「reComputer J6014 with Jetson Thor T4000」の製品ページを掲載 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/seeed-studio-recomputer-j6014-with-jetson-thor-t4000-no-seih-f2b018</id>
+        <link href="https://physicalainews.jp/news/seeed-studio-recomputer-j6014-with-jetson-thor-t4000-no-seih-f2b018"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/seeed-studio-recomputer-j6014-with-jetson-thor-t4000-no-seih-f2b018/opengraph-image?239fa34c8367487c" type="image//news/seeed-studio-recomputer-j6014-with-jetson-thor-t4000-no-seih-f2b018/opengraph-image"/>
+        <updated>2027-01-02T08:20:38.000Z</updated>
+        <summary type="html"><![CDATA[Seeed Studioは「reComputer J6014 with Jetson Thor™ T4000」の製品ページを掲載した。掲載タイトルから確認できるのはJ6014とJetson Thor T4000の組み合わせだ。製品ページへの掲載と、実機の稼働や量産実績は分けて捉える必要がある。]]></summary>
+        <content type="html"><![CDATA[Seeed Studioは「reComputer J6014 with Jetson Thor™ T4000」の製品ページを掲載した。掲載タイトルから確認できるのはJ6014とJetson Thor T4000の組み合わせだ。製品ページへの掲載と、実機の稼働や量産実績は分けて捉える必要がある。]]></content>
+        <published>2027-01-02T08:20:38.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Highlandersのヒューマノイド「N」、臼を動かされながら餅つき | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/highlanders-no-hyuumanoido-n-usu-wo-ugoka-sarenagara-mochi-t-9529f7</id>
+        <link href="https://physicalainews.jp/news/highlanders-no-hyuumanoido-n-usu-wo-ugoka-sarenagara-mochi-t-9529f7"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/highlanders-no-hyuumanoido-n-usu-wo-ugoka-sarenagara-mochi-t-9529f7/opengraph-image?239fa34c8367487c" type="image//news/highlanders-no-hyuumanoido-n-usu-wo-ugoka-sarenagara-mochi-t-9529f7/opengraph-image"/>
+        <updated>2027-01-02T08:18:30.000Z</updated>
+        <summary type="html"><![CDATA[Highlandersは12月27日、自社開発のヒューマノイド「N」が餅つきをする動画を公式Xで公開した。動画では四足歩行ロボット「HLQ EDGE」が臼を動かし、「N」が位置を補正して餅つきを続けたとImpress Watchが報じた。示されたのは動画上の動作であり、量産や継続稼働の実績とは分けて見る必要がある。]]></summary>
+        <content type="html"><![CDATA[Highlandersは12月27日、自社開発のヒューマノイド「N」が餅つきをする動画を公式Xで公開した。動画では四足歩行ロボット「HLQ EDGE」が臼を動かし、「N」が位置を補正して餅つきを続けたとImpress Watchが報じた。示されたのは動画上の動作であり、量産や継続稼働の実績とは分けて見る必要がある。]]></content>
+        <published>2027-01-02T08:18:30.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[アスメック、最大115 TOPSのDFRobot組み込みAIモジュールを取り扱い | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/asumekku-saidai-115-tops-no-dfrobot-kumikomi-ai-mojuuru-wo-t-9e5ab0</id>
+        <link href="https://physicalainews.jp/news/asumekku-saidai-115-tops-no-dfrobot-kumikomi-ai-mojuuru-wo-t-9e5ab0"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/asumekku-saidai-115-tops-no-dfrobot-kumikomi-ai-mojuuru-wo-t-9e5ab0/opengraph-image?239fa34c8367487c" type="image//news/asumekku-saidai-115-tops-no-dfrobot-kumikomi-ai-mojuuru-wo-t-9e5ab0/opengraph-image"/>
+        <updated>2027-01-02T08:17:43.000Z</updated>
+        <summary type="html"><![CDATA[prtimes.jpは2026年12月4日、「アスメック、最大115 TOPSのDFRobot組み込みAIモジュールを取り扱い」と報じた。]]></summary>
+        <content type="html"><![CDATA[prtimes.jpは2026年12月4日、「アスメック、最大115 TOPSのDFRobot組み込みAIモジュールを取り扱い」と報じた。]]></content>
+        <published>2027-01-02T08:17:43.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[36Kr、具身知能企業の2027年評価指標を問う記事を掲載 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/36kr-gu-mi-chinou-kigyou-no-2027-nen-hyouka-shihyou-wo-tou-k-6e8162</id>
+        <link href="https://physicalainews.jp/news/36kr-gu-mi-chinou-kigyou-no-2027-nen-hyouka-shihyou-wo-tou-k-6e8162"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/36kr-gu-mi-chinou-kigyou-no-2027-nen-hyouka-shihyou-wo-tou-k-6e8162/opengraph-image?239fa34c8367487c" type="image//news/36kr-gu-mi-chinou-kigyou-no-2027-nen-hyouka-shihyou-wo-tou-k-6e8162/opengraph-image"/>
+        <updated>2027-01-02T06:06:25.000Z</updated>
+        <summary type="html"><![CDATA[36Krが、具身知能企業の2027年の評価指標を扱う記事を掲載した。個別のデモ、データセット、導入台数は異なる種類の実績である。評価を考える際は、それぞれが示す能力と、示さない事項を分けて見る必要がある。]]></summary>
+        <content type="html"><![CDATA[36Krが、具身知能企業の2027年の評価指標を扱う記事を掲載した。個別のデモ、データセット、導入台数は異なる種類の実績である。評価を考える際は、それぞれが示す能力と、示さない事項を分けて見る必要がある。]]></content>
+        <published>2027-01-02T06:06:25.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NextBigFuture、Tesla Optimusを巡るAI処理の話題を報道 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/nextbigfuture-tesla-optimus-wo-meguru-ai-shori-no-wadai-wo-h-31550c</id>
+        <link href="https://physicalainews.jp/news/nextbigfuture-tesla-optimus-wo-meguru-ai-shori-no-wadai-wo-h-31550c"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/nextbigfuture-tesla-optimus-wo-meguru-ai-shori-no-wadai-wo-h-31550c/opengraph-image?239fa34c8367487c" type="image//news/nextbigfuture-tesla-optimus-wo-meguru-ai-shori-no-wadai-wo-h-31550c/opengraph-image"/>
+        <updated>2027-01-02T05:09:47.000Z</updated>
+        <summary type="html"><![CDATA[NextBigFuture.comがTesla Optimusを巡る話題を報じた。報道の存在と、ロボットの継続稼働を裏づける運用データは別の情報である。動作映像、稼働実績、販売条件を分けて確認する必要がある。]]></summary>
+        <content type="html"><![CDATA[NextBigFuture.comがTesla Optimusを巡る話題を報じた。報道の存在と、ロボットの継続稼働を裏づける運用データは別の情報である。動作映像、稼働実績、販売条件を分けて確認する必要がある。]]></content>
+        <published>2027-01-02T05:09:47.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NVIDIA「Vera Rubin」出荷再延期のうわさ、Delta Electronicsに在庫評価損の懸念と報道 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/nvidia-vera-rubin-shukka-sai-enki-nouwasa-delta-electronics-1899dd</id>
+        <link href="https://physicalainews.jp/news/nvidia-vera-rubin-shukka-sai-enki-nouwasa-delta-electronics-1899dd"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/nvidia-vera-rubin-shukka-sai-enki-nouwasa-delta-electronics-1899dd/opengraph-image?239fa34c8367487c" type="image//news/nvidia-vera-rubin-shukka-sai-enki-nouwasa-delta-electronics-1899dd/opengraph-image"/>
+        <updated>2027-01-02T05:09:01.000Z</updated>
+        <summary type="html"><![CDATA[TradingViewは2027年1月1日、NVIDIA「Vera Rubin」プラットフォームの出荷再延期のうわさを伝えた。台湾メディアの報道を引いた投稿を受け、Delta Electronicsが2027年第1四半期に在庫評価損を計上する可能性が懸念されているという。出荷延期も評価損も確定した事実ではなく、報道はうわさと懸念を伝える段階にある。]]></summary>
+        <content type="html"><![CDATA[TradingViewは2027年1月1日、NVIDIA「Vera Rubin」プラットフォームの出荷再延期のうわさを伝えた。台湾メディアの報道を引いた投稿を受け、Delta Electronicsが2027年第1四半期に在庫評価損を計上する可能性が懸念されているという。出荷延期も評価損も確定した事実ではなく、報道はうわさと懸念を伝える段階にある。]]></content>
+        <published>2027-01-02T05:09:01.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[米AIチップ法案、NVIDIA Blackwellの中国販売禁止を含むとbriefia.fr報道 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/kome-ai-chippu-houan-nvidia-blackwell-no-chuugoku-hanbaikins-f4b8fe</id>
+        <link href="https://physicalainews.jp/news/kome-ai-chippu-houan-nvidia-blackwell-no-chuugoku-hanbaikins-f4b8fe"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/kome-ai-chippu-houan-nvidia-blackwell-no-chuugoku-hanbaikins-f4b8fe/opengraph-image?239fa34c8367487c" type="image//news/kome-ai-chippu-houan-nvidia-blackwell-no-chuugoku-hanbaikins-f4b8fe/opengraph-image"/>
+        <updated>2027-01-02T05:07:12.000Z</updated>
+        <summary type="html"><![CDATA[briefia.frは2026年12月28日、米議会を通過したAIチップ法案にBlackwellの中国販売禁止が含まれると報じた。同記事によると、ドナルド・トランプ大統領は署名せずに法案を成立させる意向で、期限は1月1日とされた。中国は成立時の対抗措置を示唆し、欧州と日本の政府も法案上の義務に異議を唱えているという。]]></summary>
+        <content type="html"><![CDATA[briefia.frは2026年12月28日、米議会を通過したAIチップ法案にBlackwellの中国販売禁止が含まれると報じた。同記事によると、ドナルド・トランプ大統領は署名せずに法案を成立させる意向で、期限は1月1日とされた。中国は成立時の対抗措置を示唆し、欧州と日本の政府も法案上の義務に異議を唱えているという。]]></content>
+        <published>2027-01-02T05:07:12.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[TechInsights、2026年版「Advanced Packaging Outlook Report」を公開 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/techinsights-2026-nenban-advanced-packaging-outlook-report-w-fd4283</id>
+        <link href="https://physicalainews.jp/news/techinsights-2026-nenban-advanced-packaging-outlook-report-w-fd4283"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/techinsights-2026-nenban-advanced-packaging-outlook-report-w-fd4283/opengraph-image?239fa34c8367487c" type="image//news/techinsights-2026-nenban-advanced-packaging-outlook-report-w-fd4283/opengraph-image"/>
+        <updated>2027-01-02T05:07:03.000Z</updated>
+        <summary type="html"><![CDATA[TechInsightsが2026年版の先端パッケージング展望レポートを公開した。本稿ではレポートの個別予測や論旨には踏み込まない。関連する本紙報道と照らし、先端パッケージを評価する際の論点を整理する。]]></summary>
+        <content type="html"><![CDATA[TechInsightsが2026年版の先端パッケージング展望レポートを公開した。本稿ではレポートの個別予測や論旨には踏み込まない。関連する本紙報道と照らし、先端パッケージを評価する際の論点を整理する。]]></content>
+        <published>2027-01-02T05:07:03.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ロイター、SKHYm.BAの記事を掲載 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/roitaa-ga-skhym-ba-wo-keisai-953465</id>
+        <link href="https://physicalainews.jp/news/roitaa-ga-skhym-ba-wo-keisai-953465"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/roitaa-ga-skhym-ba-wo-keisai-953465/opengraph-image?239fa34c8367487c" type="image//news/roitaa-ga-skhym-ba-wo-keisai-953465/opengraph-image"/>
+        <updated>2027-01-02T01:52:13.000Z</updated>
+        <summary type="html"><![CDATA[ロイターは2026年12月30日、「SKHYm.BA」と題する記事を掲載した。掲載情報から確認できるのは、記事の見出しと媒体名、掲載日である。銘柄コード以外の対象企業や出来事を特定できる情報は示されていない。]]></summary>
+        <content type="html"><![CDATA[ロイターは2026年12月30日、「SKHYm.BA」と題する記事を掲載した。掲載情報から確認できるのは、記事の見出しと媒体名、掲載日である。銘柄コード以外の対象企業や出来事を特定できる情報は示されていない。]]></content>
+        <published>2027-01-02T01:52:13.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Drive Tesla Canada、Musk氏のOptimus処理速度に関する説明を報道 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/drive-tesla-canada-musk-shi-no-optimus-shorisokudo-ni-kansu-e5c13f</id>
+        <link href="https://physicalainews.jp/news/drive-tesla-canada-musk-shi-no-optimus-shorisokudo-ni-kansu-e5c13f"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/drive-tesla-canada-musk-shi-no-optimus-shorisokudo-ni-kansu-e5c13f/opengraph-image?239fa34c8367487c" type="image//news/drive-tesla-canada-musk-shi-no-optimus-shorisokudo-ni-kansu-e5c13f/opengraph-image"/>
+        <updated>2027-01-02T01:51:49.000Z</updated>
+        <summary type="html"><![CDATA[Drive Tesla Canadaが、Tesla CEO Elon MuskによるOptimusの処理速度に関する説明を報じた。動作映像の公開と、現場での継続稼働を示す証拠は分けて評価する必要がある。本稿では報道内容の再述を避け、動画で確認できる動作と運用実績の区別を考察する。]]></summary>
+        <content type="html"><![CDATA[Drive Tesla Canadaが、Tesla CEO Elon MuskによるOptimusの処理速度に関する説明を報じた。動作映像の公開と、現場での継続稼働を示す証拠は分けて評価する必要がある。本稿では報道内容の再述を避け、動画で確認できる動作と運用実績の区別を考察する。]]></content>
+        <published>2027-01-02T01:51:49.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[国交省、運転席なし自動運転車でミラーなどを適用除外 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/kokkou-shou-untenseki-nashi-jidouunten-kuruma-de-miraa-nadow-ccc805</id>
+        <link href="https://physicalainews.jp/news/kokkou-shou-untenseki-nashi-jidouunten-kuruma-de-miraa-nadow-ccc805"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/kokkou-shou-untenseki-nashi-jidouunten-kuruma-de-miraa-nadow-ccc805/opengraph-image?239fa34c8367487c" type="image//news/kokkou-shou-untenseki-nashi-jidouunten-kuruma-de-miraa-nadow-ccc805/opengraph-image"/>
+        <updated>2027-01-02T01:51:38.000Z</updated>
+        <summary type="html"><![CDATA[国交省がドライバーレス車両に対応する保安基準の改正を実施した。対象は運転席がなく、手動運転が時速6キロ以下に限られる車両だ。適用除外と、システム安全や市場投入後の監視に関する要件を分けて見る必要がある。]]></summary>
+        <content type="html"><![CDATA[国交省がドライバーレス車両に対応する保安基準の改正を実施した。対象は運転席がなく、手動運転が時速6キロ以下に限られる車両だ。適用除外と、システム安全や市場投入後の監視に関する要件を分けて見る必要がある。]]></content>
+        <published>2027-01-02T01:51:38.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[イスラエル、Nebiusと約7億8000万ドルのAI計算契約を締結 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/isuraeru-nebius-to-yaku-7-oku-8000-man-doru-no-ai-keisan-kei-358282</id>
+        <link href="https://physicalainews.jp/news/isuraeru-nebius-to-yaku-7-oku-8000-man-doru-no-ai-keisan-kei-358282"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/isuraeru-nebius-to-yaku-7-oku-8000-man-doru-no-ai-keisan-kei-358282/opengraph-image?239fa34c8367487c" type="image//news/isuraeru-nebius-to-yaku-7-oku-8000-man-doru-no-ai-keisan-kei-358282/opengraph-image"/>
+        <updated>2027-01-02T01:50:29.000Z</updated>
+        <summary type="html"><![CDATA[イスラエルはNebiusと約7億8000万ドルのAI計算能力に関する契約を結んだ。契約期間は6年で、計算能力とインフラサービスを提供する。最初のNVIDIA製GPUは2027年11月に予定されている。]]></summary>
+        <content type="html"><![CDATA[イスラエルはNebiusと約7億8000万ドルのAI計算能力に関する契約を結んだ。契約期間は6年で、計算能力とインフラサービスを提供する。最初のNVIDIA製GPUは2027年11月に予定されている。]]></content>
+        <published>2027-01-02T01:50:29.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Seeed Wiki、reComputer J501とROS 2を使う移動ロボット講座を掲載　全10モジュール | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/seeed-wiki-recomputer-j501-to-ros-2-wo-tsukau-idou-robotto-k-350037</id>
+        <link href="https://physicalainews.jp/news/seeed-wiki-recomputer-j501-to-ros-2-wo-tsukau-idou-robotto-k-350037"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/seeed-wiki-recomputer-j501-to-ros-2-wo-tsukau-idou-robotto-k-350037/opengraph-image?239fa34c8367487c" type="image//news/seeed-wiki-recomputer-j501-to-ros-2-wo-tsukau-idou-robotto-k-350037/opengraph-image"/>
+        <updated>2027-01-02T01:49:36.000Z</updated>
+        <summary type="html"><![CDATA[Seeed Wikiが、移動ロボットのフルスタック開発講座を掲載した。reComputer J501とROS 2を使い、全10モジュールで構成する。センサー接続からシミュレーション上の地図作成・ナビゲーションまでを扱う。]]></summary>
+        <content type="html"><![CDATA[Seeed Wikiが、移動ロボットのフルスタック開発講座を掲載した。reComputer J501とROS 2を使い、全10モジュールで構成する。センサー接続からシミュレーション上の地図作成・ナビゲーションまでを扱う。]]></content>
+        <published>2027-01-02T01:49:36.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Seeed Studio、オープンソース移動ロボットの構築記事を掲載 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/seeed-studio-oopunsoosu-idou-robotto-no-kouchiku-kiji-wo-kei-286a15</id>
+        <link href="https://physicalainews.jp/news/seeed-studio-oopunsoosu-idou-robotto-no-kouchiku-kiji-wo-kei-286a15"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/seeed-studio-oopunsoosu-idou-robotto-no-kouchiku-kiji-wo-kei-286a15/opengraph-image?239fa34c8367487c" type="image//news/seeed-studio-oopunsoosu-idou-robotto-no-kouchiku-kiji-wo-kei-286a15/opengraph-image"/>
+        <updated>2027-01-02T01:48:20.000Z</updated>
+        <summary type="html"><![CDATA[Seeed Studio Forumが、オープンソース移動ロボットの構築を扱う記事を掲載した。記事の題名はAI Agent、ROS 2 Navigation、Vision Trackingを掲げる。構成や性能の評価には、実装条件と実機での検証内容が焦点となる。]]></summary>
+        <content type="html"><![CDATA[Seeed Studio Forumが、オープンソース移動ロボットの構築を扱う記事を掲載した。記事の題名はAI Agent、ROS 2 Navigation、Vision Trackingを掲げる。構成や性能の評価には、実装条件と実機での検証内容が焦点となる。]]></content>
+        <published>2027-01-02T01:48:20.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Seeed Studio、SO-101のピック・アンド・プレース実験記事を掲載 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/seeed-studio-so-101-no-pikku-ando-pureesu-jikken-kiji-wo-kei-f4f4e6</id>
+        <link href="https://physicalainews.jp/news/seeed-studio-so-101-no-pikku-ando-pureesu-jikken-kiji-wo-kei-f4f4e6"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/seeed-studio-so-101-no-pikku-ando-pureesu-jikken-kiji-wo-kei-f4f4e6/opengraph-image?239fa34c8367487c" type="image//news/seeed-studio-so-101-no-pikku-ando-pureesu-jikken-kiji-wo-kei-f4f4e6/opengraph-image"/>
+        <updated>2027-01-02T01:47:31.000Z</updated>
+        <summary type="html"><![CDATA[Seeed Studioは2026年12月24日、SO-101を使ったピック・アンド・プレース実験の記事を掲載した。記事は、物体の位置推定と把持・持ち上げの実行を扱う。認識スコアと把持の安定性を分けて評価する必要がある事例だ。]]></summary>
+        <content type="html"><![CDATA[Seeed Studioは2026年12月24日、SO-101を使ったピック・アンド・プレース実験の記事を掲載した。記事は、物体の位置推定と把持・持ち上げの実行を扱う。認識スコアと把持の安定性を分けて評価する必要がある事例だ。]]></content>
+        <published>2027-01-02T01:47:31.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[36Kr、AIマッサージロボットを扱う消費者向け事業を報道 | 日本フィジカルAI新聞]]></title>
+        <id>https://physicalainews.jp/news/36kr-ai-massaajirobotto-wo-atsukau-shouhisha-muke-jigyou-wo-892d60</id>
+        <link href="https://physicalainews.jp/news/36kr-ai-massaajirobotto-wo-atsukau-shouhisha-muke-jigyou-wo-892d60"/>
+        <link rel="enclosure" href="https://physicalainews.jp/news/36kr-ai-massaajirobotto-wo-atsukau-shouhisha-muke-jigyou-wo-892d60/opengraph-image?239fa34c8367487c" type="image//news/36kr-ai-massaajirobotto-wo-atsukau-shouhisha-muke-jigyou-wo-892d60/opengraph-image"/>
+        <updated>2027-01-02T01:36:40.000Z</updated>
+        <summary type="html"><![CDATA[36KrがAIマッサージロボットを題材とする記事を掲載した。記事の掲載は、ロボットの消費者向け用途を扱う報道事例となる。個別事業の実装規模や採算性は、記事の掲載だけでは判断できない。]]></summary>
+        <content type="html"><![CDATA[36KrがAIマッサージロボットを題材とする記事を掲載した。記事の掲載は、ロボットの消費者向け用途を扱う報道事例となる。個別事業の実装規模や採算性は、記事の掲載だけでは判断できない。]]></content>
+        <published>2027-01-02T01:36:40.000Z</published>
+    </entry>
+</feed>
